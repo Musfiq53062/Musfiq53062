@@ -17,7 +17,7 @@
 I'm a Computer Science and Engineering undergraduate at American International University–Bangladesh (AIUB), focused primarily on AI/ML engineering. I build machine learning pipelines using Python, from data preprocessing and feature engineering to model training, evaluation and explainability, with particular interests in computer vision, natural language processing and trustworthy AI. My academic research has strengthened my ability to design reproducible experiments, analyze evidence and communicate technical findings. I complement these skills with software engineering experience gained through developing secure, database-driven applications and REST-based systems. I'm seeking opportunities to turn research insights into reliable, practical AI solutions while continuing to grow as an engineer and researcher.
 
 - **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
-- Computational Theory focus · .NET minor · Three-time Dean's List
+- Computational Theory focus · .NET minor · Five-time Dean's List
 - IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
 
 ## Featured AI/ML projects
@@ -27,7 +27,16 @@ I'm a Computer Science and Engineering undergraduate at American International U
 
 ## Research & publications
 
-**3 conference papers accepted and presented** · **1 published dataset**
+**1 published dataset** · **3 conference papers accepted and presented**
+
+### Published dataset
+
+**Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)**  
+Mendeley Data, v1 · Published 29 September 2026 · Co-authored with Md Ramim Islam · **2,428 daily records × 45 variables** · 21 November 2019–3 August 2026 · CC BY 4.0
+
+Additional daily electricity records collected from the [Bangladesh Power Development Board (BPDB) Daily Generation Archive](https://misc.bpdb.gov.bd/daily-generation-archive), extending coverage through 3 August 2026. **[Published Mendeley Data DOI: 10.17632/yp5y4thtfm.1](https://doi.org/10.17632/yp5y4thtfm.1)**
+
+### Conference papers (accepted and presented)
 
 1. **Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh**  
    IEEE i-COSTE 2026 · First author and presenter  
@@ -37,13 +46,6 @@ I'm a Computer Science and Engineering undergraduate at American International U
 3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Divisional Electricity Demand–Supply Indicators**  
    ICCIT 2026 · Third author
 
-### Published dataset
-
-**Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)**  
-Mendeley Data · Co-authored with Md Ramim Islam · **2,428 records × 45 variables** · CC BY 4.0
-
-Additional daily electricity records collected from the [Bangladesh Power Development Board (BPDB) Daily Generation Archive](https://misc.bpdb.gov.bd/daily-generation-archive), extending coverage through 3 August 2026. **[Published Mendeley Data DOI: 10.17632/yp5y4thtfm.1](https://doi.org/10.17632/yp5y4thtfm.1)**
-
 ## Selected software projects
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private research and productivity workspace; JavaScript, PostgreSQL, Supabase and access controls. [Public demo](https://lifeos-musfiq53062.vercel.app/)
@@ -52,6 +54,7 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 - **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET; inventory and billing coursework.
 - **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
 - **[Data Structures and Algorithms in C++](https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp)** — Refactored C++17 coursework covering 25 algorithm and data-structure topics, with 1,069 correctness checks, CI and sanitizer workflows.
+- **[3D Nature Scene](https://github.com/Musfiq53062/3D-Nature-Scene)** — Team C++17/OpenGL computer graphics coursework with interactive terrain, six weather presets and dynamic day–night lighting; browser build compiled from the original source into WebAssembly. [Live browser demo](https://musfiq53062.github.io/3D-Nature-Scene/)
 - **[OpenGL Rasterization Lab](https://github.com/Musfiq53062/OpenGL-Rasterization-Lab)** — C++17 computer graphics coursework with all-octant DDA and midpoint rasterization, interactive FreeGLUT rendering and automated geometry tests. [Live browser demo](https://musfiq53062.github.io/OpenGL-Rasterization-Lab/)
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
