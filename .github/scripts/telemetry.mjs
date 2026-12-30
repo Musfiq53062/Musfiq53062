@@ -51,9 +51,28 @@ export function metrics(days){
 }
 export const level=(n,max)=>n===0?0:max<=1?4:Math.min(4,1+Math.floor(Math.log(n)/Math.log(max)*3.999));
 const ramp=['#141c27','#0d3f43','#126a63','#1aa08a','#5eead4'];
-export function publicProfileCounts(u){
-  const fields={repos:u.repositories?.totalCount,followers:u.followers?.totalCount,following:u.following?.totalCount};
+export function publicProfileCounts(u,verifiedRepos){
+  const fields={repos:verifiedRepos,followers:u.followers?.totalCount,following:u.following?.totalCount};
   return Object.fromEntries(Object.entries(fields).filter(([,v])=>Number.isSafeInteger(v)&&v>=0));
+}
+// Read repository count from the anonymous public profile, not the authenticated
+// repository connection (which can include inaccessible/private repositories).
+export function parsePublicRepoCount(html){
+  const counts=[];
+  for(const m of html.matchAll(/<a\b[^>]*href="\/Musfiq53062\?tab=repositories"[^>]*>([\s\S]*?)<\/a>/g)){
+    const count=m[1].match(/<span\b[^>]*class="Counter"[^>]*>\s*([0-9,]+)\s*<\/span>/);
+    if(count)counts.push(integer(Number(count[1].replaceAll(',',''))));
+  }
+  if(!counts.length||counts.some(n=>n!==counts[0]))throw Error('Unverified public repository count');
+  return counts[0];
+}
+async function collectPublicRepoCount(){
+  try{
+    const r=await fetch('https://github.com/'+OWNER,{credentials:'omit',redirect:'error',headers:{Accept:'text/html','Accept-Language':'en-US','User-Agent':'public-profile-calendar'},signal:AbortSignal.timeout(15000)});
+    if(!r.ok)throw Error('Unavailable public profile');
+    const html=await r.text();if(html.length>1000000)throw Error('Unexpected profile response');
+    return parsePublicRepoCount(html);
+  }catch{console.log('Anonymous public repository count unavailable; omitting it.');return undefined;}
 }
 export function telemetryTiles(days,extras={}){
   const m=metrics(days),counts=extras.counts||{},types=extras.types;
@@ -131,24 +150,25 @@ export async function collectPublicProfile(p){
   const days=normalize({totalContributions:selected.reduce((n,r)=>n+r.contributionCount,0),weeks:[{contributionDays:selected}]},p.start,p.end);
   return {days,extras:{source:'public-profile'}};
 }
-const QUERY=`query($login:String!, $from:DateTime!, $to:DateTime!) { user(login:$login){login repositories(privacy:PUBLIC){totalCount} followers{totalCount} following{totalCount} contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}restrictedContributionsCount totalCommitContributions totalPullRequestContributions totalIssueContributions}}}`;
+const QUERY=`query($login:String!, $from:DateTime!, $to:DateTime!) { user(login:$login){login followers{totalCount} following{totalCount} contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}restrictedContributionsCount totalCommitContributions totalPullRequestContributions totalIssueContributions}}}`;
 export async function collect(token,now=new Date()){
   const p=period(now);
   const res=await request('/graphql',token,{query:QUERY,variables:{login:OWNER,from:p.from,to:p.to}});
   const u=res.data?.user;
   if(u?.login!==OWNER)throw Error('Wrong calendar owner');
   const c=u.contributionsCollection;
+  const counts=publicProfileCounts(u,await collectPublicRepoCount());
   // The built-in token is scoped to this public profile repository, not private projects.
   // A restricted contribution total can indicate anonymized private counts in the visible calendar.
   // We cannot safely identify those calendar days; leave the previous public-only output intact.
   if(integer(c.restrictedContributionsCount, 'restricted contributions') !== 0) {
     console.log('API calendar contains restricted counts; using only the unauthenticated public profile calendar.');
     const publicResult=await collectPublicProfile(p);
-    publicResult.extras.counts=publicProfileCounts(u);
+    publicResult.extras.counts=counts;
     return publicResult;
   }
   const days=normalize(c.contributionCalendar,p.start,p.end);
-  return {days,extras:{source:'api',counts:publicProfileCounts(u),types:{commits:c.totalCommitContributions,prs:c.totalPullRequestContributions,issues:c.totalIssueContributions}}};
+  return {days,extras:{source:'api',counts,types:{commits:c.totalCommitContributions,prs:c.totalPullRequestContributions,issues:c.totalIssueContributions}}};
 }
 if(isMain(import.meta.url)){
   const {days,extras}=await collect(guard());

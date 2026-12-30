@@ -126,7 +126,7 @@ test('API client refuses a different origin before attempting any fetch', async(
 test('dashboard shows eight meaningful metrics and omits unverified type-specific breakdown', async()=>{
   const { telemetryTiles,publicProfileCounts }=await import('../.github/scripts/telemetry.mjs');
   const days=normalize(cal,'2024-02-28','2024-03-01');
-  const counts=publicProfileCounts({repositories:{totalCount:16},followers:{totalCount:0},following:{totalCount:3}});
+  const counts=publicProfileCounts({repositories:{totalCount:22},followers:{totalCount:0},following:{totalCount:3}},16);
   assert.deepEqual(counts,{repos:16,followers:0,following:3});
   const fallback=telemetryTiles(days,{source:'public-profile',counts,types:{commits:999,prs:888,issues:777}});
   assert.equal(fallback.length,8);
@@ -135,4 +135,14 @@ test('dashboard shows eight meaningful metrics and omits unverified type-specifi
   const full=telemetryTiles(days,{source:'api',counts,types:{commits:2,prs:1,issues:0}});
   assert.deepEqual(full.slice(3,6).map(t=>t.slice(0,2)),[[2,'commits'],[1,'pull requests'],[0,'issues']]);
   assert.match(telemetry(days,{}),/>—<\/text>/);
+});
+
+
+test('public repository count comes only from anonymous profile tab', async()=>{
+  const {parsePublicRepoCount,publicProfileCounts}=await import('../.github/scripts/telemetry.mjs');
+  const link=n=>`<a data-tab-item="repositories" href="/Musfiq53062?tab=repositories">Repositories <span class="Counter">${n}</span></a>`;
+  assert.equal(parsePublicRepoCount(link(16)+link(16)),16);
+  assert.throws(()=>parsePublicRepoCount(link(16)+link(22)));
+  assert.throws(()=>parsePublicRepoCount('<span class="Counter">22</span>'));
+  assert.equal(publicProfileCounts({repositories:{totalCount:22}}).repos,undefined);
 });
