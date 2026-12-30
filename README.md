@@ -51,6 +51,7 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 - **[Car Rental Management System](https://github.com/Musfiq53062/Car-Rental-management)** — Independent Java 21/Swing portfolio edition with hashed local credentials, date-based availability, reservation history and cancellation. [Live browser simulation](https://musfiq53062.github.io/Car-Rental-management/)
 - **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET; inventory and billing coursework.
 - **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
+- **[Data Structures and Algorithms in C++](https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp)** — Refactored C++17 coursework covering 25 algorithm and data-structure topics, with 1,069 correctness checks, CI and sanitizer workflows.
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
 ### Ongoing AI engineering projects (planning stage)
@@ -107,7 +108,7 @@ Technologies used in my projects, research and coursework.
   <img src="assets/icons/Linux-Dark.svg" width="48" height="48" alt="Linux" title="Linux" />
 </p>
 
-**ML libraries:** scikit-learn, pandas, NumPy, SHAP, XGBoost, LightGBM, Jupyter. **Additional tools:** SQL, Entity Framework Core, REST APIs, SQL Server, Kaggle and GitHub Actions.
+**ML libraries:** scikit-learn, pandas, NumPy, SHAP, XGBoost, LightGBM, Jupyter. **Additional tools:** C++17, SQL, Entity Framework Core, REST APIs, SQL Server, Kaggle and GitHub Actions.
 
 ## Telemetry
 
