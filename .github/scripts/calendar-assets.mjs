@@ -1,0 +1,11 @@
+import { mkdirSync } from 'node:fs';
+import { guard, writeSvg } from './common.mjs';
+import { collect, render } from './telemetry.mjs';
+import { snake } from './snake.mjs';
+const { days, extras } = await collect(guard());
+const telemetry=render(days, extras), light=snake(days,'light'), dark=snake(days,'dark');
+mkdirSync('dist',{recursive:true});
+writeSvg('assets/telemetry.svg',telemetry);
+writeSvg('dist/github-contribution-grid-snake.svg',light);
+writeSvg('dist/github-contribution-grid-snake-dark.svg',dark);
+console.log('Generated telemetry and both snake themes from the same verified public calendar.');

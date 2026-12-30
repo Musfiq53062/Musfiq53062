@@ -1,0 +1,237 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="66" viewBox="0 0 900 66" overflow="hidden" role="img" aria-label="Scrolling verified technical stack">
+  <title>Technical stack</title>
+  <desc>Selected technologies used in projects and coursework. The same list is available as text in the profile.</desc>
+  <defs>
+    <linearGradient id="mqbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#080d18"/>
+      <stop offset="1" stop-color="#0b1120"/>
+    </linearGradient>
+    <linearGradient id="fadeL" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0a0f1c" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0a0f1c" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeR" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#0a0f1c" stop-opacity="1"/>
+      <stop offset="1" stop-color="#0a0f1c" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="soft">
+      <rect width="900" height="66" fill="#fff"/>
+      <rect width="70" height="66" fill="url(#fadeL)"/>
+      <rect x="830" width="70" height="66" fill="url(#fadeR)"/>
+    </mask>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+    .track { animation: slide 43s linear infinite; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1864px); } }
+    @media (prefers-reduced-motion: reduce) { .track { animation: none; } }
+  </style>
+
+  <rect width="900" height="66" rx="14" fill="url(#mqbg)"/>
+  <rect x="1" y="1" width="898" height="64" rx="14" fill="none" stroke="#5eead4" stroke-opacity="0.12"/>
+
+  <g mask="url(#soft)" class="sans">
+    <g class="track">
+      <g transform="translate(0, 20)">
+        <rect width="81" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Python</text>
+      </g>
+      <g transform="translate(91, 20)">
+        <rect width="51" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">C#</text>
+      </g>
+      <g transform="translate(152, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Java</text>
+      </g>
+      <g transform="translate(228, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">JavaScript</text>
+      </g>
+      <g transform="translate(349, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">TypeScript</text>
+      </g>
+      <g transform="translate(470, 20)">
+        <rect width="58" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PHP</text>
+      </g>
+      <g transform="translate(538, 20)">
+        <rect width="89" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PyTorch</text>
+      </g>
+      <g transform="translate(637, 20)">
+        <rect width="127" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">scikit-learn</text>
+      </g>
+      <g transform="translate(774, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">SHAP</text>
+      </g>
+      <g transform="translate(850, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">NumPy</text>
+      </g>
+      <g transform="translate(933, 20)">
+        <rect width="81" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">pandas</text>
+      </g>
+      <g transform="translate(1024, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">React</text>
+      </g>
+      <g transform="translate(1107, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Vite</text>
+      </g>
+      <g transform="translate(1183, 20)">
+        <rect width="96" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Tailwind</text>
+      </g>
+      <g transform="translate(1289, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">.NET</text>
+      </g>
+      <g transform="translate(1365, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PostgreSQL</text>
+      </g>
+      <g transform="translate(1486, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">SQL Server</text>
+      </g>
+      <g transform="translate(1607, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">MySQL</text>
+      </g>
+      <g transform="translate(1690, 20)">
+        <rect width="96" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Supabase</text>
+      </g>
+      <g transform="translate(1796, 20)">
+        <rect width="58" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Git</text>
+      </g>
+      <g transform="translate(1864, 20)">
+        <rect width="81" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Python</text>
+      </g>
+      <g transform="translate(1955, 20)">
+        <rect width="51" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">C#</text>
+      </g>
+      <g transform="translate(2016, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Java</text>
+      </g>
+      <g transform="translate(2092, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">JavaScript</text>
+      </g>
+      <g transform="translate(2213, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">TypeScript</text>
+      </g>
+      <g transform="translate(2334, 20)">
+        <rect width="58" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PHP</text>
+      </g>
+      <g transform="translate(2402, 20)">
+        <rect width="89" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PyTorch</text>
+      </g>
+      <g transform="translate(2501, 20)">
+        <rect width="127" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">scikit-learn</text>
+      </g>
+      <g transform="translate(2638, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">SHAP</text>
+      </g>
+      <g transform="translate(2714, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">NumPy</text>
+      </g>
+      <g transform="translate(2797, 20)">
+        <rect width="81" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">pandas</text>
+      </g>
+      <g transform="translate(2888, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">React</text>
+      </g>
+      <g transform="translate(2971, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Vite</text>
+      </g>
+      <g transform="translate(3047, 20)">
+        <rect width="96" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Tailwind</text>
+      </g>
+      <g transform="translate(3153, 20)">
+        <rect width="66" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">.NET</text>
+      </g>
+      <g transform="translate(3229, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#5eead4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#5eead4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">PostgreSQL</text>
+      </g>
+      <g transform="translate(3350, 20)">
+        <rect width="111" height="26" rx="13" fill="#0f1626" stroke="#c4b5fd" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#c4b5fd" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">SQL Server</text>
+      </g>
+      <g transform="translate(3471, 20)">
+        <rect width="73" height="26" rx="13" fill="#0f1626" stroke="#7dd3fc" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#7dd3fc" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">MySQL</text>
+      </g>
+      <g transform="translate(3554, 20)">
+        <rect width="96" height="26" rx="13" fill="#0f1626" stroke="#fcd34d" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#fcd34d" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Supabase</text>
+      </g>
+      <g transform="translate(3660, 20)">
+        <rect width="58" height="26" rx="13" fill="#0f1626" stroke="#f9a8d4" stroke-opacity="0.35"/>
+        <circle cx="12" cy="13" r="2.6" fill="#f9a8d4" opacity="0.85"/>
+        <text x="22" y="17.5" font-size="12.5" fill="#cbd5e1">Git</text>
+      </g>
+    </g>
+  </g>
+</svg>

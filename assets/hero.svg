@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" overflow="hidden" role="img" aria-label="Musfiqur Rahman — AI/ML Research and Software Engineering">
+  <title>Musfiqur Rahman</title>
+  <desc>AI/ML Research · Software Engineering. Computer Science and Engineering at AIUB.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#05070f"/>
+      <stop offset="0.5" stop-color="#0a1020"/>
+      <stop offset="1" stop-color="#0a0d1c"/>
+    </linearGradient>
+
+    <radialGradient id="a1" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a2" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.44"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a3" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="a4" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f472b6" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#f472b6" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="nameFill" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ecfeff"/>
+      <stop offset="0.4" stop-color="#99f6e4"/>
+      <stop offset="0.75" stop-color="#c4b5fd"/>
+      <stop offset="1" stop-color="#f5d0fe"/>
+    </linearGradient>
+
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5eead4" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#5eead4" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="blur28"><feGaussianBlur stdDeviation="28"/></filter>
+    <filter id="glow" x="-25%" y="-60%" width="150%" height="220%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge>
+        <feMergeNode in="b"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="nameClip"><text x="450" y="168" text-anchor="middle" font-size="61" font-weight="350" letter-spacing="6" class="sans">MUSFIQUR RAHMAN</text></clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, system-ui, sans-serif; }
+    .breathe { animation: breathe 8s ease-in-out infinite; }
+    .tw { animation: tw 4.5s ease-in-out infinite; }
+    .rise { transform-box: fill-box; transform-origin: center; animation: rise linear infinite; }
+    .orbit { transform-origin: 450px 150px; animation: spin 60s linear infinite; }
+    .orbit2 { transform-origin: 450px 150px; animation: spin 42s linear infinite reverse; }
+    @keyframes breathe { 0%,100% { opacity: .9; } 50% { opacity: 1; } }
+    @keyframes tw { 0%,100% { opacity: .12; } 50% { opacity: .85; } }
+    @keyframes rise {
+      0% { transform: translateY(0); opacity: 0; }
+      12% { opacity: .9; }
+      80% { opacity: .5; }
+      100% { transform: translateY(-190px); opacity: 0; }
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+
+    .aurora1 { animation: aurora1 28s linear infinite; } @keyframes aurora1 { 0.000% { transform: translate(0px,0px); } 33.333% { transform: translate(110px,45px); } 66.667% { transform: translate(-40px,15px); } 100.000% { transform: translate(0px,0px); } }
+    .aurora2 { animation: aurora2 23s linear infinite; } @keyframes aurora2 { 0.000% { transform: translate(0px,0px); } 33.333% { transform: translate(-95px,40px); } 66.667% { transform: translate(30px,-25px); } 100.000% { transform: translate(0px,0px); } }
+    .aurora3 { animation: aurora3 32s linear infinite; } @keyframes aurora3 { 0.000% { transform: translate(0px,0px); } 33.333% { transform: translate(70px,-35px); } 66.667% { transform: translate(-80px,-10px); } 100.000% { transform: translate(0px,0px); } }
+    .aurora4 { animation: aurora4 37s linear infinite; } @keyframes aurora4 { 0.000% { transform: translate(0px,0px); } 33.333% { transform: translate(-120px,30px); } 66.667% { transform: translate(60px,55px); } 100.000% { transform: translate(0px,0px); } }
+    .shine-sweep { animation: shine-sweep 6.5s linear 1s infinite; }
+    @keyframes shine-sweep { from { transform: translateX(0); } to { transform: translateX(1240px); } }
+    @media (prefers-reduced-motion: reduce) {
+      .aurora1,.aurora2,.aurora3,.aurora4,.shine-sweep { animation: none; }
+      .shine-sweep { display: none; }
+      .breathe,.tw,.rise,.orbit,.orbit2 { animation: none; }
+    }
+  </style>
+
+  <rect width="900" height="300" rx="18" fill="url(#night)"/>
+
+  <g filter="url(#blur28)">
+    <ellipse cx="160" cy="60" rx="240" ry="120" fill="url(#a1)" class="aurora1"/>
+    <ellipse cx="720" cy="100" rx="250" ry="130" fill="url(#a2)" class="aurora2"/>
+    <ellipse cx="430" cy="270" rx="300" ry="110" fill="url(#a3)" class="aurora3"/>
+    <ellipse cx="560" cy="30" rx="200" ry="95" fill="url(#a4)" class="aurora4"/>
+  </g>
+
+  <g fill="#e0f2fe">
+    <circle class="tw" cx="96" cy="215" r="1.3"/>
+    <circle class="tw" cx="232" cy="52" r="1" style="animation-delay:-1.4s"/>
+    <circle class="tw" cx="388" cy="34" r="1.4" style="animation-delay:-2.7s"/>
+    <circle class="tw" cx="540" cy="58" r="1" style="animation-delay:-0.7s"/>
+    <circle class="tw" cx="676" cy="238" r="1.3" style="animation-delay:-3.4s"/>
+    <circle class="tw" cx="812" cy="62" r="1.1" style="animation-delay:-2.1s"/>
+    <circle class="tw" cx="856" cy="206" r="1.4" style="animation-delay:-4.1s"/>
+    <circle class="tw" cx="304" cy="252" r="1" style="animation-delay:-1.9s"/>
+    <circle class="tw" cx="150" cy="120" r="1.1" style="animation-delay:-3.8s"/>
+    <circle class="tw" cx="742" cy="150" r="1" style="animation-delay:-0.4s"/>
+  </g>
+
+  <g class="orbit" fill="none" stroke="#5eead4" stroke-opacity="0.10" stroke-dasharray="2 14">
+    <circle cx="450" cy="150" r="132"/>
+  </g>
+  <g class="orbit2" fill="none" stroke="#c4b5fd" stroke-opacity="0.12" stroke-dasharray="2 20">
+    <circle cx="450" cy="150" r="158"/>
+  </g>
+
+  <g fill="#a5f3ea">
+    <circle class="rise" cx="180" cy="255" r="1.8" style="animation-duration:11s;animation-delay:0s"/>
+    <circle class="rise" cx="268" cy="262" r="1.2" style="animation-duration:14s;animation-delay:-3s"/>
+    <circle class="rise" cx="352" cy="258" r="1.5" style="animation-duration:12s;animation-delay:-6s"/>
+    <circle class="rise" cx="455" cy="265" r="1.1" style="animation-duration:16s;animation-delay:-2s"/>
+    <circle class="rise" cx="548" cy="256" r="1.7" style="animation-duration:13s;animation-delay:-8s"/>
+    <circle class="rise" cx="640" cy="263" r="1.2" style="animation-duration:15s;animation-delay:-4s"/>
+    <circle class="rise" cx="726" cy="259" r="1.5" style="animation-duration:11.5s;animation-delay:-7s"/>
+  </g>
+
+  <rect x="1" y="1" width="898" height="298" rx="18" fill="none" stroke="#5eead4" stroke-opacity="0.16"/>
+
+  <g class="sans breathe" filter="url(#glow)">
+    <text x="450" y="168" text-anchor="middle" font-size="61" font-weight="350" letter-spacing="6" fill="url(#nameFill)">MUSFIQUR RAHMAN</text>
+  </g>
+
+  <g clip-path="url(#nameClip)">
+    <rect x="-320" y="100" width="300" height="90" fill="url(#shine)" class="shine-sweep"/>
+  </g>
+
+  <rect x="270" y="196" width="360" height="1.4" rx="0.7" fill="url(#rule)"/>
+  <text x="450" y="228" text-anchor="middle" class="sans" font-size="23" font-weight="450" fill="#dbeafe">AI/ML Research · Software Engineering</text>
+  <text x="450" y="255" text-anchor="middle" class="sans" font-size="17" fill="#a5f3ea">Computer Science &amp; Engineering · AIUB</text>
+</svg>

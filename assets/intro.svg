@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="64" viewBox="0 0 900 64" role="img" aria-label="CSE at AIUB, Explainable AI, Computer Vision, Software Engineering">
+  <title>Research and engineering focus</title>
+  <desc>Animated introduction to research interests and engineering directions; a text summary is available in the profile.</desc>
+  <defs><clipPath id="typing"><rect class="reveal" width="900" height="64"/></clipPath></defs>
+  <style>
+    .mono { font-family: ui-monospace, Consolas, monospace; font-size:23px; fill:#99f6e4; }
+    .line { opacity:0; animation:line 25s linear infinite; }
+    .l1 { opacity:1; animation-delay:0s; } .l2 { animation-delay:5s; } .l3 { animation-delay:10s; } .l4 { animation-delay:15s; } .l5 { animation-delay:20s; }
+    .reveal { transform-origin:0 0; animation:reveal 5s steps(30,end) infinite; }
+    @keyframes line { 0%,19.9% { opacity:1; } 20%,100% { opacity:0; } }
+    @keyframes reveal { 0% { transform:scaleX(.50); } 50%,100% { transform:scaleX(1); } }
+    @media(prefers-reduced-motion:reduce) { .line,.reveal { animation:none; } .line { opacity:0; } .l1 { opacity:1; } }
+  </style>
+  <rect width="900" height="64" rx="14" fill="#080d18"/>
+  <g clip-path="url(#typing)">
+    <text x="26" y="40" class="mono line l1">&gt; CSE undergraduate at AIUB</text>
+    <text x="26" y="40" class="mono line l2">&gt; Exploring explainable machine learning</text>
+    <text x="26" y="40" class="mono line l3">&gt; Computer vision and trustworthy AI</text>
+    <text x="26" y="40" class="mono line l4">&gt; Building software and research tools</text>
+    <text x="26" y="40" class="mono line l5">&gt; Open to research and engineering opportunities</text>
+  </g>
+</svg>

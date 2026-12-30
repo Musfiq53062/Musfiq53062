@@ -1,0 +1,129 @@
+name: Profile maintenance
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - 'assets/**'
+      - '.github/scripts/**'
+      - '.github/workflows/profile.yml'
+      - 'tests/**'
+permissions:
+  contents: read
+concurrency:
+  group: profile-maintenance
+  cancel-in-progress: false
+jobs:
+  validate:
+    if: github.repository == 'Musfiq53062/Musfiq53062'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - run: node --test tests/*.test.mjs
+      - run: node .github/scripts/validate.mjs
+  refresh:
+    if: github.repository == 'Musfiq53062/Musfiq53062'
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: '22'
+      - name: Verify scope
+        run: |
+          test "$GITHUB_REPOSITORY" = Musfiq53062/Musfiq53062
+          case "$(git remote get-url origin)" in
+            https://github.com/Musfiq53062/Musfiq53062|https://github.com/Musfiq53062/Musfiq53062.git) ;;
+            *) echo 'Unexpected remote'; exit 1 ;;
+          esac
+          test "$(git branch --show-current)" = main
+      - name: Test exact checked-out main revision
+        run: |
+          node --test tests/*.test.mjs
+          node .github/scripts/validate.mjs
+      - name: Generate repository language distribution
+        id: languages
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/languages.mjs
+      - name: Generate public calendar telemetry and snake
+        id: calendar
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/calendar-assets.mjs
+      - name: Validate candidate assets
+        env:
+          CALENDAR: ${{ steps.calendar.outcome }}
+        run: |
+          if [ "$CALENDAR" = success ]; then
+            node .github/scripts/validate.mjs --generated
+          else
+            git restore -- assets/telemetry.svg
+            node .github/scripts/validate.mjs
+          fi
+      - name: Commit and push genuine changed generated assets
+        env:
+          LANGUAGES: ${{ steps.languages.outcome }}
+          CALENDAR: ${{ steps.calendar.outcome }}
+        run: |
+          git config --local user.name 'github-actions[bot]'
+          git config --local user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          if [ "$LANGUAGES" = success ]; then git add assets/langs.svg; else git restore -- assets/langs.svg; fi
+          if [ "$CALENDAR" = success ]; then git add assets/telemetry.svg; fi
+          if ! git diff --cached --quiet; then
+            git commit -m 'chore: refresh generated profile assets'
+            test "$(git show -s --format='%an <%ae>')" = 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+            git push origin HEAD:refs/heads/main
+            git show -s --format='%h %an'
+          else
+            echo 'No changes in verified generated assets'
+          fi
+      - name: Publish genuine changed contribution snakes to output branch
+        if: steps.calendar.outcome == 'success'
+        run: |
+          folder="$RUNNER_TEMP/profile-output"
+          if git ls-remote --exit-code --heads origin refs/heads/output >/dev/null; then
+            git fetch --depth=1 origin refs/heads/output
+            git worktree add --detach "$folder" FETCH_HEAD
+          else
+            git worktree add --detach "$folder" HEAD
+            git -C "$folder" switch --orphan generated-output
+          fi
+          install -m 0644 dist/github-contribution-grid-snake.svg "$folder/github-contribution-grid-snake.svg"
+          install -m 0644 dist/github-contribution-grid-snake-dark.svg "$folder/github-contribution-grid-snake-dark.svg"
+          git -C "$folder" add github-contribution-grid-snake.svg github-contribution-grid-snake-dark.svg
+          if ! git -C "$folder" diff --cached --quiet; then
+            git -C "$folder" commit -m 'chore: update contribution visualizations'
+            test "$(git -C "$folder" show -s --format='%an <%ae>')" = 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>'
+            git -C "$folder" push origin HEAD:refs/heads/output
+            git -C "$folder" show -s --format='%h %an'
+          else
+            echo 'No changes in snake visualizations'
+          fi
+      - name: Report generation status
+        if: always()
+        env:
+          LANGUAGES: ${{ steps.languages.outcome }}
+          CALENDAR: ${{ steps.calendar.outcome }}
+        run: |
+          echo "Language generation: $LANGUAGES"
+          echo "Public calendar generation: $CALENDAR"
+          test "$LANGUAGES" = success && test "$CALENDAR" = success
