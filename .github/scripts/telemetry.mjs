@@ -92,23 +92,23 @@ export function render(days, extras={}){
     const value=Number.isSafeInteger(v)&&v>=0?String(v):'—';const x=x0+i*128;
     return `<g class="tile"><rect x="${x}" y="103" width="118" height="78" rx="12" fill="#111827" stroke="#28364a"/><text x="${x+59}" y="135" text-anchor="middle" font-size="27" font-weight="650" fill="${c}">${value}</text><text x="${x+59}" y="161" text-anchor="middle" font-size="12" fill="#b0bed1">${k}</text></g>`;
   }).join('');
-  let labels='',previous='',lastColumn=-99;
+  // A partial first month may share a column with the next one. Give
+  // the label to the month that starts there, keeping both sets of cells.
+  const starts=days.filter((d,i)=>i===0 || d.date.endsWith('-01'));
+  const labels=starts.map((d,i)=>{
+    if(starts[i+1] && starts[i+1].col-d.col<2)return '';
+    const text=new Date(d.date+'T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
+    return `<text x="${x0+d.col*step}" y="207" font-size="11" fill="#9baac0">${text}</text>`;
+  }).join('');
   const cells=days.map((d)=>{
-    const month=d.date.slice(0,7),x=x0+d.col*step,y=217+d.row*step;
-    if(month!==previous){
-      previous=month;
-      if(d.col>=lastColumn+2&&d.col<53){
-        const text=new Date(d.date+'T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
-        labels+=`<text x="${x}" y="207" font-size="11" fill="#9baac0">${text}</text>`;lastColumn=d.col;
-      }
-    }
+    const x=x0+d.col*step,y=217+d.row*step;
     return `<rect x="${x}" y="${y}" width="15" height="15" rx="3" fill="${ramp[level(d.n,m.peak)]}" class="cell"><title>${d.date}: ${d.n}</title></rect>`;
   }).join('');
   const source=extras.source==='public-profile'?'Public GitHub profile':'GitHub API';
   const detailed=tiles[3][1]==='commits';
-  const note=detailed?'Public contribution breakdown for the reporting period.':'Public calendar totals; type-specific counts are not asserted.';
+  const note=detailed?'Contribution counts by type.':'Daily totals from the public calendar.';
   const desc=tiles.map(([v,k])=>`${Number.isSafeInteger(v)&&v>=0?v:'Unavailable'} ${k}`).join(', ');
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">Contribution telemetry</title><desc id="desc">${m.total} contributions, ${m.current} day current streak, ${m.longest} day best streak. ${days[0].date} to ${days.at(-1).date}. ${desc}.</desc>${bgDefs}<style>.tile{animation:rise .7s ease-out both}.cell{animation:fade .9s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tile,.cell{animation:none}}</style>${panel(W,H)}<g font-family="Segoe UI, system-ui,sans-serif"><text x="40" y="40" font-size="22" font-weight="650" fill="#e2e8f0">Contribution telemetry</text><text x="40" y="67" font-size="14" fill="#b0bed1">${days[0].date} → ${days.at(-1).date} · ${source} · trailing 365 calendar dates</text><circle cx="972" cy="34" r="4" fill="#5eead4"/><text x="1060" y="39" text-anchor="end" font-size="12" fill="#5eead4">PUBLIC</text><rect x="40" y="85" width="1020" height="1" fill="url(#rule)"/>${cards}${labels}${cells}<g font-family="Consolas, monospace" font-size="12" fill="#9baac0"><text x="40" y="366">Less</text>${ramp.map((c,i)=>`<rect x="${83+i*19}" y="355" width="15" height="15" rx="3" fill="${c}"/>`).join('')}<text x="183" y="366">More</text><text x="1060" y="366" text-anchor="end">Peak day · ${m.peak}</text></g><text x="40" y="389" font-size="11.5" fill="#b0bed1">${note} Streaks allow an unfinished today.</text></g></svg>\n`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">Contribution telemetry</title><desc id="desc">${m.total} contributions, ${m.current} day current streak, ${m.longest} day best streak. ${days[0].date} to ${days.at(-1).date}. ${desc}.</desc>${bgDefs}<style>.tile{animation:rise .7s ease-out both}.cell{animation:fade .9s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tile,.cell{animation:none}}</style>${panel(W,H)}<g font-family="Segoe UI, system-ui,sans-serif"><text x="40" y="40" font-size="22" font-weight="650" fill="#e2e8f0">Contribution telemetry</text><text x="40" y="67" font-size="14" fill="#b0bed1">${days[0].date} → ${days.at(-1).date} · ${source} · ${days.length} days · UTC</text><circle cx="972" cy="34" r="4" fill="#5eead4"/><text x="1060" y="39" text-anchor="end" font-size="12" fill="#5eead4">PUBLIC</text><rect x="40" y="85" width="1020" height="1" fill="url(#rule)"/>${cards}${labels}${cells}<g font-family="Consolas, monospace" font-size="12" fill="#9baac0"><text x="40" y="366">Less</text>${ramp.map((c,i)=>`<rect x="${83+i*19}" y="355" width="15" height="15" rx="3" fill="${c}"/>`).join('')}<text x="183" y="366">More</text><text x="1060" y="366" text-anchor="end">Peak day · ${m.peak}</text></g><text x="40" y="389" font-size="11.5" fill="#b0bed1">${note} A day without activity breaks the streak only after midnight UTC.</text></g></svg>\n`;
 }
 // The unauthenticated public calendar is an independent source of visitor-visible
 // aggregate daily counts. No credential, private repository identity, or API-only

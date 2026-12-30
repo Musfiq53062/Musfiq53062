@@ -55,6 +55,36 @@ test('rendered calendar and snakes are data-derived, theme aware and reduced-mot
   assert.notEqual(light,dark);
 });
 
+test('a short December at the start of the grid does not hide January',()=>{
+  const start='2025-12-31', end='2026-12-30';
+  const contributionDays=Array.from({length:365},(_,i)=>({
+    date:new Date(parseDate(start)+i*86400000).toISOString().slice(0,10), contributionCount:0
+  }));
+  const days=normalize({totalContributions:0,weeks:[{contributionDays}]},start,end);
+  const chart=telemetry(days);
+  const labels=[...chart.matchAll(/>([A-Z][a-z]{2})<\/text>/g)].map(m=>m[1]);
+  assert.deepEqual(labels,'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' '));
+  assert.ok(chart.includes(start) && chart.includes(end));
+  assert.equal(chart.match(/class="cell"/g).length,365);
+});
+
+test('each snake segment trails the head around the loop in both themes',()=>{
+  const days=normalize(cal,'2024-02-28','2024-03-01');
+  for(const theme of ['light','dark']){
+    const svg=snake(days,theme);
+    const parts=[...svg.matchAll(/<circle r="([\d.]+)"[^>]*><animateMotion [^>]*dur="([\d.]+)s" begin="(-?[\d.]+)s"/g)]
+      .map(([,radius,dur,begin])=>({radius:+radius,dur:+dur,begin:+begin})).sort((a,b)=>b.radius-a.radius);
+    assert.ok(parts.length>1);
+    const head=parts[0];
+    assert.equal(Math.abs(head.begin%head.dur),0);
+    for(let i=1;i<parts.length;i++){
+      const lag=(parts[i].begin-head.begin+head.dur)%head.dur;
+      assert.ok(lag>0 && lag<head.dur/2,'Tail must follow the head');
+      assert.ok(parts[i].begin>parts[i-1].begin);
+    }
+  }
+});
+
 test('REST pagination traverses pages, deduplicates, and queries only eligible public repos', async()=>{
   const { collect }=await import('../.github/scripts/languages.mjs');
   const original=globalThis.fetch,calls=[];

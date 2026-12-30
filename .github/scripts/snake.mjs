@@ -24,8 +24,13 @@ export function snake(days,theme){
     const [x,y]=point(d),color=p.cells[level(d.n,m.peak)];
     return `<rect x="${x-5.5}" y="${y-5.5}" width="11" height="11" rx="2" fill="${p.cells[0]}"/><rect class="activity" x="${x-5.5}" y="${y-5.5}" width="11" height="11" rx="2" fill="${color}"><title>${d.date}: ${d.n}</title></rect>`;
   }).join('');
-  // Tail segments share a closed path with staggered phase offsets.
-  const snakeParts=Array.from({length:9},(_,i)=>`<circle r="${Math.max(2.5,5.4-i*.31).toFixed(2)}" fill="${p.snake}" opacity="${(1-i*.055).toFixed(2)}"><animateMotion path="${path}" dur="${duration}s" begin="-${(i*.09).toFixed(2)}s" repeatCount="indefinite"/></circle>`).reverse().join('');
+  // Start one loop in the past so the whole tail is present on frame one.
+  // Delay each smaller segment by the time it takes to travel seven pixels.
+  const lag=7*duration/total;
+  const snakeParts=Array.from({length:9},(_,i)=>{
+    const begin=(-duration+i*lag).toFixed(4);
+    return `<circle r="${Math.max(2.5,5.4-i*.31).toFixed(2)}" fill="${p.snake}" opacity="${(1-i*.055).toFixed(2)}"><animateMotion path="${path}" dur="${duration}s" begin="${begin}s" repeatCount="indefinite"/></circle>`;
+  }).reverse().join('');
   const overlay=days.filter(d=>d.n>0).map(d=>{
     const [x,y]=point(d),t=Math.max(.00001,Math.min(.99999,dist[index.get(d.date)]/total)).toFixed(5);
     return `<rect class="consumed" x="${x-5.5}" y="${y-5.5}" width="11" height="11" rx="2" fill="${p.cells[0]}" opacity="0"><animate attributeName="opacity" calcMode="discrete" values="0;1;0" keyTimes="0;${t};1" dur="${duration}s" repeatCount="indefinite"/></rect>`;
