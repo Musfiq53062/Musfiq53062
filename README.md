@@ -92,7 +92,11 @@ Mendeley Data, version 1 · 29 September 2026 · Co-authored with Md Ramim Islam
 
 [View contribution activity on GitHub](https://github.com/Musfiq53062)
 
-*Contribution animation is generated from the public GitHub activity calendar by the repository workflow.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg">
+  <img alt="Animated contribution grid based on public GitHub activity" src="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
