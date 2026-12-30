@@ -16,7 +16,7 @@
 
 ## About me
 
-I study Computer Science and Engineering at American International University–Bangladesh (AIUB). I work on explainable machine learning and computer vision, and I’m interested in natural language processing. Outside my research, I build web applications to organize academic work and manage my portfolio.
+I’m **Md. Musfiqur Rahman**, a Computer Science and Engineering undergraduate at American International University–Bangladesh (AIUB), Dhaka, Bangladesh. I work on explainable machine learning and computer vision, and I’m interested in natural language processing. Outside my research, I build web applications to organize academic work and manage my portfolio.
 
 - **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
 - Computational Theory focus · .NET minor · Five-time Dean's List

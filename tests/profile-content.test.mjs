@@ -42,3 +42,10 @@ test('featured research links directly to the notebook and both sets of recorded
   'Pawsight/blob/main/results/few_shot_results.csv'
  ])assert.ok(section.includes('](https://github.com/Musfiq53062/'+path+')'),path);
 });
+
+test('public README contains crawlable name and university identity rather than relying on SVG text',()=>{
+ const section=profile.split('## About me')[1].split('## Featured AI/ML projects')[0];
+ assert.match(section,/Md\. Musfiqur Rahman/);
+ assert.match(section,/American International University–Bangladesh \(AIUB\), Dhaka, Bangladesh/);
+ assert.match(profile,/\[CV\]\(https:\/\/musfiq53062\.github\.io\/Portfolio\/documents\/Md-Musfiqur-Rahman-CV\.pdf\)/);
+});
