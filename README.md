@@ -6,7 +6,9 @@
 
 **AI/ML Engineering · Research · Software Engineering**<br>Open to AI/ML, research and software engineering internships
 
-[Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
+**[Visit my live portfolio ↗](https://musfiq53062.github.io/Portfolio/)** · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
+
+[About](#about-me) · [Dataset](#published-dataset) · [Conference research](#conference-papers-accepted-and-presented) · [Engineering projects](#selected-software-projects) · [Skills](#technical-stack) · [Activity](#telemetry)
 
 </div>
 
@@ -46,6 +48,8 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Divisional Electricity Demand–Supply Indicators**  
    ICCIT 2026 · Third author
 
+*Conference acceptance and presentation are distinct from proceedings publication; official publication links are listed only when verified.*
+
 ## Selected software projects
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private research and productivity workspace; JavaScript, PostgreSQL, Supabase and access controls. [Public demo](https://lifeos-musfiq53062.vercel.app/)
@@ -72,6 +76,8 @@ Technologies used in my projects, research and coursework.
 
 ### Languages
 
+Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
+
 <p>
   <img src="assets/icons/Python-Dark.svg" width="48" height="48" alt="Python" title="Python" />
   <img src="assets/icons/CS.svg" width="48" height="48" alt="C#" title="C#" />
@@ -85,12 +91,16 @@ Technologies used in my projects, research and coursework.
 
 ### AI / ML and data
 
+PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
+
 <p>
   <img src="assets/icons/PyTorch-Dark.svg" width="48" height="48" alt="PyTorch" title="PyTorch" />
   <img src="assets/icons/TensorFlow-Dark.svg" width="48" height="48" alt="TensorFlow / Keras (coursework)" title="TensorFlow / Keras (coursework)" />
 </p>
 
 ### Web, backend and databases
+
+Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
 
 <p>
   <img src="assets/icons/Supabase-Dark.svg" width="48" height="48" alt="Supabase" title="Supabase" />
@@ -104,6 +114,8 @@ Technologies used in my projects, research and coursework.
 
 ### Engineering and deployment
 
+Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
+
 <p>
   <img src="assets/icons/Git.svg" width="48" height="48" alt="Git" title="Git" />
   <img src="assets/icons/Github-Dark.svg" width="48" height="48" alt="GitHub" title="GitHub" />
@@ -112,19 +124,17 @@ Technologies used in my projects, research and coursework.
   <img src="assets/icons/Linux-Dark.svg" width="48" height="48" alt="Linux" title="Linux" />
 </p>
 
-**ML libraries:** scikit-learn, pandas, NumPy, SHAP, XGBoost, LightGBM, Jupyter. **Additional tools:** C++17, SQL, Entity Framework Core, REST APIs, SQL Server, Kaggle and GitHub Actions.
-
 ## Telemetry
 
 <img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution telemetry with reporting period, activity metrics and contribution heatmap" />
 
-*Automatically refreshed every six hours using verified public-facing GitHub data. Unavailable figures are not estimated.*
+*Generated from public-facing GitHub data by [Profile maintenance](https://github.com/Musfiq53062/Musfiq53062/actions/workflows/profile.yml), configured for six-hour scheduled runs, manual dispatch and relevant pushes. The chart reports the last successful refresh; unavailable figures are not estimated.*
 
 ### Repository languages
 
 <img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
 
-*Language usage reflects repository bytes, not proficiency.*
+*GitHub Linguist bytes from eligible public repositories owned by this account, excluding forks, archived and empty repositories, and the profile repository. Notebook content is included; bytes are not skill-proficiency scores.*
 
 ### Contribution activity
 

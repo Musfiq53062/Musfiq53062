@@ -15,3 +15,12 @@ test('approved public engineering showcase links to the actual project deploymen
  }
  assert.ok(profile.includes('https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp'));
 });
+
+test('profile navigation points to real Markdown sections and labels the live portfolio',()=>{
+ const headings=profile.split('\n').filter(line=>/^#{1,6} /.test(line)).map(line=>line.replace(/^#{1,6} /,'').toLowerCase().replace(/[()&/]/g,'').replace(/ /g,'-'));
+ for(const m of profile.matchAll(/\]\(#([a-z0-9-]+)\)/g))assert.ok(headings.includes(m[1]),'Missing profile section: '+m[1]);
+ assert.match(profile,/Visit my live portfolio/);
+ assert.match(profile,/configured for six-hour scheduled runs/);
+ assert.match(profile,/last successful refresh/);
+ assert.match(profile,/C\+\+17 · Java/);
+});
