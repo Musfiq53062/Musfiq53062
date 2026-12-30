@@ -52,6 +52,7 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 - **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET; inventory and billing coursework.
 - **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
 - **[Data Structures and Algorithms in C++](https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp)** — Refactored C++17 coursework covering 25 algorithm and data-structure topics, with 1,069 correctness checks, CI and sanitizer workflows.
+- **[OpenGL Rasterization Lab](https://github.com/Musfiq53062/OpenGL-Rasterization-Lab)** — C++17 computer graphics coursework with all-octant DDA and midpoint rasterization, interactive FreeGLUT rendering and automated geometry tests. [Live browser demo](https://musfiq53062.github.io/OpenGL-Rasterization-Lab/)
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
 ### Ongoing AI engineering projects (planning stage)
