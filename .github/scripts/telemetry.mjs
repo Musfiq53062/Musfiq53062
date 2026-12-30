@@ -51,29 +51,45 @@ export function metrics(days){
 }
 export const level=(n,max)=>n===0?0:max<=1?4:Math.min(4,1+Math.floor(Math.log(n)/Math.log(max)*3.999));
 const ramp=['#141c27','#0d3f43','#126a63','#1aa08a','#5eead4'];
+export function publicProfileCounts(u){
+  const fields={repos:u.repositories?.totalCount,followers:u.followers?.totalCount,following:u.following?.totalCount};
+  return Object.fromEntries(Object.entries(fields).filter(([,v])=>Number.isSafeInteger(v)&&v>=0));
+}
+export function telemetryTiles(days,extras={}){
+  const m=metrics(days),counts=extras.counts||{},types=extras.types;
+  const verifiedTypes=extras.source==='api'&&types&&['commits','prs','issues'].every(k=>Number.isSafeInteger(types[k])&&types[k]>=0);
+  return [
+    [m.total,'contributions','#5eead4'],[m.current,'day streak','#38bdf8'],[m.longest,'best streak','#a78bfa'],
+    ...(verifiedTypes?[[types.commits,'commits','#a5b4fc'],[types.prs,'pull requests','#fdba74'],[types.issues,'issues','#f9a8d4']]:
+      [[days.filter(d=>d.n>0).length,'active days','#a5b4fc'],[m.peak,'peak day','#fdba74'],[counts.following,'following','#f9a8d4']]),
+    [counts.repos,'public repos','#cbd5e1'],[counts.followers,'followers','#cbd5e1']
+  ];
+}
 export function render(days, extras={}){
   if(!days.length)throw Error('Calendar empty');
-  const m=metrics(days),W=880,H=390;
-  const tiles=[
-    [m.total,'contributions','#5eead4'],[m.current,'current streak','#38bdf8'],[m.longest,'best streak','#a5b4fc']
-  ];
+  const m=metrics(days),W=1100,H=400,x0=40,step=19;
+  const tiles=telemetryTiles(days,extras);
   const cards=tiles.map(([v,k,c],i)=>{
-    integer(v);const x=34+i*274;
-    return `<g class="tile"><rect x="${x}" y="82" width="263" height="60" rx="10" fill="#0f1626" stroke="#243044"/><text x="${x+131.5}" y="109" text-anchor="middle" font-size="28" font-weight="600" fill="${c}">${v}</text><text x="${x+131.5}" y="130" text-anchor="middle" font-size="15" fill="#a4b4c8">${k}</text></g>`;
+    const value=Number.isSafeInteger(v)&&v>=0?String(v):'—';const x=x0+i*128;
+    return `<g class="tile"><rect x="${x}" y="103" width="118" height="78" rx="12" fill="#111827" stroke="#28364a"/><text x="${x+59}" y="135" text-anchor="middle" font-size="27" font-weight="650" fill="${c}">${value}</text><text x="${x+59}" y="161" text-anchor="middle" font-size="12" fill="#b0bed1">${k}</text></g>`;
   }).join('');
-  let labels='',previous='';
+  let labels='',previous='',lastColumn=-99;
   const cells=days.map((d)=>{
-    const month=d.date.slice(0,7),x=34+d.col*15,y=185+d.row*15;
-    if(month!==previous && d.col<52){
+    const month=d.date.slice(0,7),x=x0+d.col*step,y=217+d.row*step;
+    if(month!==previous){
       previous=month;
-      const text=new Date(d.date+'T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
-      labels+=`<text x="${x}" y="174" font-size="10.5" fill="#94a3b8">${text}</text>`;
+      if(d.col>=lastColumn+2&&d.col<53){
+        const text=new Date(d.date+'T00:00:00Z').toLocaleString('en-US',{month:'short',timeZone:'UTC'});
+        labels+=`<text x="${x}" y="207" font-size="11" fill="#9baac0">${text}</text>`;lastColumn=d.col;
+      }
     }
-    return `<rect x="${x}" y="${y}" width="12" height="12" rx="2.5" fill="${ramp[level(d.n,m.peak)]}" class="cell"><title>${d.date}: ${d.n}</title></rect>`;
+    return `<rect x="${x}" y="${y}" width="15" height="15" rx="3" fill="${ramp[level(d.n,m.peak)]}" class="cell"><title>${d.date}: ${d.n}</title></rect>`;
   }).join('');
-  const notes='Current streak allows an unfinished today. Only public-facing daily totals are shown.';
   const source=extras.source==='public-profile'?'Public GitHub profile':'GitHub API';
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">Contribution telemetry</title><desc id="desc">${m.total} contributions, ${m.current} day current streak, ${m.longest} day best streak. ${days[0].date} to ${days.at(-1).date}.</desc>${bgDefs}<style>.tile{animation:rise .7s ease-out both}.cell{animation:fade .9s ease-out both}.live{animation:pulse 2.6s ease-in-out infinite}@keyframes rise{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}@media(prefers-reduced-motion:reduce){.tile,.cell,.live{animation:none}}</style>${panel(W,H)}<g font-family="Segoe UI, system-ui,sans-serif"><text x="34" y="40" font-size="20" font-weight="600" fill="#e2e8f0">Contribution telemetry</text><text x="34" y="64" font-size="14" fill="#94a3b8">${days[0].date} → ${days.at(-1).date} · ${source} · trailing 365 calendar dates</text><circle class="live" cx="784" cy="35" r="4" fill="#5eead4"/><text x="796" y="39" font-size="11" fill="#5eead4">PUBLIC</text><rect x="34" y="72" width="812" height="1" fill="url(#rule)"/>${cards}${labels}${cells}<g font-family="Consolas, monospace" font-size="12" fill="#94a3b8"><text x="34" y="317">Less</text>${ramp.map((c,i)=>`<rect x="${75+i*15}" y="307" width="12" height="12" rx="2.5" fill="${c}"/>`).join('')}<text x="156" y="317">More</text><text x="846" y="317" text-anchor="end">Peak day · ${m.peak}</text><text x="34" y="348">${notes}</text><text x="34" y="370">Streaks restricted to the reporting period.</text></g></g></svg>\n`;
+  const detailed=tiles[3][1]==='commits';
+  const note=detailed?'Public contribution breakdown for the reporting period.':'Public calendar totals; type-specific counts are not asserted.';
+  const desc=tiles.map(([v,k])=>`${Number.isSafeInteger(v)&&v>=0?v:'Unavailable'} ${k}`).join(', ');
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="title desc"><title id="title">Contribution telemetry</title><desc id="desc">${m.total} contributions, ${m.current} day current streak, ${m.longest} day best streak. ${days[0].date} to ${days.at(-1).date}. ${desc}.</desc>${bgDefs}<style>.tile{animation:rise .7s ease-out both}.cell{animation:fade .9s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}@keyframes fade{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tile,.cell{animation:none}}</style>${panel(W,H)}<g font-family="Segoe UI, system-ui,sans-serif"><text x="40" y="40" font-size="22" font-weight="650" fill="#e2e8f0">Contribution telemetry</text><text x="40" y="67" font-size="14" fill="#b0bed1">${days[0].date} → ${days.at(-1).date} · ${source} · trailing 365 calendar dates</text><circle cx="972" cy="34" r="4" fill="#5eead4"/><text x="1060" y="39" text-anchor="end" font-size="12" fill="#5eead4">PUBLIC</text><rect x="40" y="85" width="1020" height="1" fill="url(#rule)"/>${cards}${labels}${cells}<g font-family="Consolas, monospace" font-size="12" fill="#9baac0"><text x="40" y="366">Less</text>${ramp.map((c,i)=>`<rect x="${83+i*19}" y="355" width="15" height="15" rx="3" fill="${c}"/>`).join('')}<text x="183" y="366">More</text><text x="1060" y="366" text-anchor="end">Peak day · ${m.peak}</text></g><text x="40" y="389" font-size="11.5" fill="#b0bed1">${note} Streaks allow an unfinished today.</text></g></svg>\n`;
 }
 // The unauthenticated public calendar is an independent source of visitor-visible
 // aggregate daily counts. No credential, private repository identity, or API-only
@@ -115,7 +131,7 @@ export async function collectPublicProfile(p){
   const days=normalize({totalContributions:selected.reduce((n,r)=>n+r.contributionCount,0),weeks:[{contributionDays:selected}]},p.start,p.end);
   return {days,extras:{source:'public-profile'}};
 }
-const QUERY=`query($login:String!, $from:DateTime!, $to:DateTime!) { user(login:$login){login contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}restrictedContributionsCount totalCommitContributions totalPullRequestContributions totalIssueContributions}}}`;
+const QUERY=`query($login:String!, $from:DateTime!, $to:DateTime!) { user(login:$login){login repositories(privacy:PUBLIC){totalCount} followers{totalCount} following{totalCount} contributionsCollection(from:$from,to:$to){contributionCalendar{totalContributions weeks{contributionDays{date contributionCount}}}restrictedContributionsCount totalCommitContributions totalPullRequestContributions totalIssueContributions}}}`;
 export async function collect(token,now=new Date()){
   const p=period(now);
   const res=await request('/graphql',token,{query:QUERY,variables:{login:OWNER,from:p.from,to:p.to}});
@@ -127,10 +143,12 @@ export async function collect(token,now=new Date()){
   // We cannot safely identify those calendar days; leave the previous public-only output intact.
   if(integer(c.restrictedContributionsCount, 'restricted contributions') !== 0) {
     console.log('API calendar contains restricted counts; using only the unauthenticated public profile calendar.');
-    return collectPublicProfile(p);
+    const publicResult=await collectPublicProfile(p);
+    publicResult.extras.counts=publicProfileCounts(u);
+    return publicResult;
   }
   const days=normalize(c.contributionCalendar,p.start,p.end);
-  return {days,extras:{source:'api'}};
+  return {days,extras:{source:'api',counts:publicProfileCounts(u),types:{commits:c.totalCommitContributions,prs:c.totalPullRequestContributions,issues:c.totalIssueContributions}}};
 }
 if(isMain(import.meta.url)){
   const {days,extras}=await collect(guard());

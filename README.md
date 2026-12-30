@@ -52,24 +52,75 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 - **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
+### Ongoing AI engineering projects (planning stage)
+
+- **[VisionGuard-AI](https://github.com/Musfiq53062/VisionGuard-AI)** — Exploring edge computer vision with Python, PyTorch and FastAPI.
+- **[PredictIQ](https://github.com/Musfiq53062/PredictIQ)** — Designing predictive analytics and MLOps workflows with Java, Spring Boot and Python.
+- **[Cognify-AI](https://github.com/Musfiq53062/Cognify-AI)** — Exploring multi-agent knowledge and reasoning with C#/.NET and Python.
+
 [All projects and details](https://musfiq53062.github.io/Portfolio/#projects)
 
 ## Technical stack
 
-<img src="assets/marquee.svg" width="100%" alt="Python, C#, Java, JavaScript, PHP, PyTorch, scikit-learn, SHAP, React, .NET, PostgreSQL and related tools" />
+Technologies used in my projects, research and coursework.
 
-- **Languages:** Python, C#, Java, JavaScript, TypeScript, PHP, SQL
-- **Machine learning:** PyTorch, scikit-learn, XGBoost, LightGBM, SHAP, pandas, NumPy
-- **Web & backend:** React, Tailwind CSS, ASP.NET Core MVC, EF Core, REST APIs, PHP MVC
-- **Databases & tools:** PostgreSQL, Supabase, SQL Server, MySQL, Git, GitHub Actions, Jupyter, Kaggle
+### Languages
 
-<img src="assets/nightcity.svg" width="100%" alt="" />
+<p>
+  <img src="assets/icons/Python-Dark.svg" width="48" height="48" alt="Python" title="Python" />
+  <img src="assets/icons/CS.svg" width="48" height="48" alt="C#" title="C#" />
+  <img src="assets/icons/Java-Dark.svg" width="48" height="48" alt="Java" title="Java" />
+  <img src="assets/icons/JavaScript.svg" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="assets/icons/TypeScript.svg" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="assets/icons/PHP-Dark.svg" width="48" height="48" alt="PHP" title="PHP" />
+  <img src="assets/icons/HTML.svg" width="48" height="48" alt="HTML5" title="HTML5" />
+  <img src="assets/icons/CSS.svg" width="48" height="48" alt="CSS3" title="CSS3" />
+</p>
 
-## GitHub activity
+### AI / ML and data
+
+<p>
+  <img src="assets/icons/PyTorch-Dark.svg" width="48" height="48" alt="PyTorch" title="PyTorch" />
+  <img src="assets/icons/TensorFlow-Dark.svg" width="48" height="48" alt="TensorFlow / Keras (coursework)" title="TensorFlow / Keras (coursework)" />
+</p>
+
+### Web, backend and databases
+
+<p>
+  <img src="assets/icons/Supabase-Dark.svg" width="48" height="48" alt="Supabase" title="Supabase" />
+  <img src="assets/icons/React-Dark.svg" width="48" height="48" alt="React" title="React" />
+  <img src="assets/icons/Vite-Dark.svg" width="48" height="48" alt="Vite" title="Vite" />
+  <img src="assets/icons/TailwindCSS-Dark.svg" width="48" height="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <img src="assets/icons/DotNet.svg" width="48" height="48" alt=".NET" title=".NET" />
+  <img src="assets/icons/PostgreSQL-Dark.svg" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="assets/icons/MySQL-Dark.svg" width="48" height="48" alt="MySQL" title="MySQL" />
+</p>
+
+### Engineering and deployment
+
+<p>
+  <img src="assets/icons/Git.svg" width="48" height="48" alt="Git" title="Git" />
+  <img src="assets/icons/Github-Dark.svg" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="assets/icons/Docker.svg" width="48" height="48" alt="Docker (basic)" title="Docker (basic)" />
+  <img src="assets/icons/Vercel-Dark.svg" width="48" height="48" alt="Vercel" title="Vercel" />
+  <img src="assets/icons/Linux-Dark.svg" width="48" height="48" alt="Linux" title="Linux" />
+</p>
+
+**ML libraries:** scikit-learn, pandas, NumPy, SHAP, XGBoost, LightGBM, Jupyter. **Additional tools:** SQL, Entity Framework Core, REST APIs, SQL Server, Kaggle and GitHub Actions.
+
+## Telemetry
+
+<img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution telemetry with reporting period, activity metrics and contribution heatmap" />
+
+*Automatically refreshed every six hours using verified public-facing GitHub data. Unavailable figures are not estimated.*
+
+### Repository languages
 
 <img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
 
-<img src="assets/telemetry.svg" width="100%" alt="GitHub contribution activity, reporting period and streak metrics" />
+*Language usage reflects repository bytes, not proficiency.*
+
+### Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
@@ -77,6 +128,6 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
   <img alt="Animated contribution grid based on public GitHub activity" src="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-*Updated automatically using publicly visible GitHub data. Language usage reflects repository bytes, not proficiency.*
+*Contribution grid uses the same public calendar as the telemetry above.*
 
 <img src="assets/divider.svg" width="100%" alt="" />
