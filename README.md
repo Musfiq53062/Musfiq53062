@@ -4,9 +4,9 @@
 <img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
 <img src="assets/badges.svg" width="100%" alt="AIUB CSE; CGPA 3.93/4.00; open to internships" />
 
-**AI/ML Engineering · Research · Software Engineering**<br>Open to internships
+**AI/ML Engineering · Research · Software Engineering**<br>Open to AI/ML, research and software engineering internships
 
-[Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755)
+[Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
 </div>
 
@@ -20,7 +20,10 @@ I'm a Computer Science and Engineering undergraduate at American International U
 - Computational Theory focus · .NET minor · Three-time Dean's List
 - IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
 
-<img src="assets/nightcity.svg" width="100%" alt="" />
+## Featured AI/ML projects
+
+- **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)** — Built Python feature-engineering, classification and SHAP explainability pipelines on **21,780 region-day samples across nine electricity regions**.
+- **[PawSight](https://github.com/Musfiq53062/Pawsight)** — Team research prototype for few-shot canine eye disease classification using PyTorch, ResNet-18 and prototype learning. Saved 50-shot evaluation: **91.69% ± 0.47 mean accuracy** across 20 episodes (reused test images; research prototype, not clinical validation).
 
 ## Research & publications
 
@@ -39,16 +42,9 @@ I'm a Computer Science and Engineering undergraduate at American International U
 **Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)**  
 Mendeley Data · Co-authored with Md Ramim Islam · **2,428 records × 45 variables** · CC BY 4.0
 
-Extended the [original dataset](https://doi.org/10.17632/x7r7wdb39k.1) using public BPDB daily records through August 2026. [View published dataset](https://doi.org/10.17632/yp5y4thtfm.1)
+Additional daily electricity records collected from the [Bangladesh Power Development Board (BPDB) Daily Generation Archive](https://misc.bpdb.gov.bd/daily-generation-archive), extending coverage through 3 August 2026. **[Published Mendeley Data DOI: 10.17632/yp5y4thtfm.1](https://doi.org/10.17632/yp5y4thtfm.1)**
 
-## Selected projects
-
-**AI/ML research**
-
-- **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)** — Python ensemble models and SHAP explanations across nine electricity regions.
-- **[PawSight](https://github.com/Musfiq53062/Pawsight)** — Team research prototype for few-shot canine eye disease classification using PyTorch, ResNet-18 and prototype learning.
-
-**Software engineering**
+## Selected software projects
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private research and productivity workspace; JavaScript, PostgreSQL, Supabase and access controls. [Public demo](https://lifeos-musfiq53062.vercel.app/)
 - **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Live](https://cms-musfiq53062.vercel.app/)
@@ -66,6 +62,8 @@ Extended the [original dataset](https://doi.org/10.17632/x7r7wdb39k.1) using pub
 - **Machine learning:** PyTorch, scikit-learn, XGBoost, LightGBM, SHAP, pandas, NumPy
 - **Web & backend:** React, Tailwind CSS, ASP.NET Core MVC, EF Core, REST APIs, PHP MVC
 - **Databases & tools:** PostgreSQL, Supabase, SQL Server, MySQL, Git, GitHub Actions, Jupyter, Kaggle
+
+<img src="assets/nightcity.svg" width="100%" alt="" />
 
 ## GitHub activity
 
