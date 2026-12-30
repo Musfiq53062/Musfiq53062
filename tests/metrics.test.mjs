@@ -76,14 +76,46 @@ test('REST pagination traverses pages, deduplicates, and queries only eligible p
     assert(!calls.some(([url])=>url.includes('ignored-')));
   } finally { globalThis.fetch=original; }
 });
-test('calendar collector fails closed on restricted counts and wrong user', async()=>{
+function publicYear(year,oneDate){
+  const start=Date.parse(year+'-01-01T00:00:00Z'),end=Date.parse(year+'-12-31T00:00:00Z');
+  let body='',count=0;
+  for(let t=start;t<=end;t+=86400000){
+    const date=new Date(t).toISOString().slice(0,10),id='cell-'+date,n=date===oneDate?1:0;
+    count+=n;
+    body+=`<td data-date="${date}" id="${id}"></td><tool-tip for="${id}">${n?'1 contribution':'No contributions'} on January 1st.</tool-tip>`;
+  }
+  return `<h2 id="js-contribution-activity-description">${count} contributions in ${year}</h2>${body}`;
+}
+test('restricted API counts are never rendered; fallback uses only anonymous public day counts',async()=>{
   const {collect}=await import('../.github/scripts/telemetry.mjs');
+  const original=globalThis.fetch,calls=[];
+  try{
+    globalThis.fetch=async(url,options)=>{
+      const u=new URL(url);calls.push({url:u.href,options});
+      if(u.hostname==='api.github.com')return new Response(JSON.stringify({data:{user:{login:'Musfiq53062',contributionsCollection:{restrictedContributionsCount:999}}}}),{status:200});
+      const year=u.searchParams.get('from').slice(0,4);
+      return new Response(publicYear(year,'2024-03-01'),{status:200});
+    };
+    const result=await collect('unit-test-token',new Date('2024-03-01T10:00:00Z'));
+    assert.equal(result.extras.source,'public-profile');
+    assert.equal(metrics(result.days).total,1);
+    assert.equal(result.days.length,365);
+    assert(calls.slice(1).every(c=>!c.options.headers.authorization&&!c.options.headers.Authorization&&c.options.credentials==='omit'&&c.options.redirect==='error'));
+    assert.match(telemetry(result.days,result.extras),/Public GitHub profile/);
+    assert.doesNotMatch(telemetry(result.days,result.extras),/>999</);
+  }finally{globalThis.fetch=original;}
+});
+test('wrong API identity is refused, and a malformed or incomplete anonymous calendar fails closed',async()=>{
+  const {collect,parsePublicYear}=await import('../.github/scripts/telemetry.mjs');
   const original=globalThis.fetch;
   try{
-    for(const u of [{login:'Musfiq53062',contributionsCollection:{restrictedContributionsCount:1}},{login:'someone'}]){
-      globalThis.fetch=async()=>new Response(JSON.stringify({data:{user:u}}),{status:200});
-      await assert.rejects(collect('unit-test-token'),/restricted counts|Wrong calendar owner/);
-    }
+    globalThis.fetch=async()=>new Response(JSON.stringify({data:{user:{login:'someone'}}}),{status:200});
+    await assert.rejects(collect('unit-test-token'),/Wrong calendar owner/);
+    const html=publicYear('2024','2024-03-01');
+    assert.equal(parsePublicYear(html,'2024').length,366);
+    assert.throws(()=>parsePublicYear(html.replace('1 contributions in','2 contributions in'),'2024'),/totals disagree/);
+    assert.throws(()=>parsePublicYear(html.replace('for="cell-2024-01-01"','for="wrong"'),'2024'),/Unpaired/);
+    assert.throws(()=>parsePublicYear(html.slice(0,-100),'2024'),/Incomplete/);
   }finally{globalThis.fetch=original;}
 });
 test('API client refuses a different origin before attempting any fetch', async()=>{

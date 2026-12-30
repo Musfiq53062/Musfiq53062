@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Research and Software Engineering" />
+<img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering" />
 <img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
 <img src="assets/badges.svg" width="100%" alt="AIUB CSE; CGPA 3.93/4.00; open to internships" />
 
-**AI/ML Research · Software Engineering · Open to internships**
+**AI/ML Engineering · Research · Software Engineering**<br>Open to internships
 
 [Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
@@ -14,7 +14,7 @@
 
 ## About me
 
-I'm a CSE undergraduate at American International University–Bangladesh (AIUB), working on applied machine learning, explainable AI and practical software systems. I build research tools and data-driven applications, with an emphasis on reliable evaluation, reproducible experiments and maintainable code.
+I'm a Computer Science and Engineering undergraduate at American International University–Bangladesh (AIUB), focused primarily on AI/ML engineering. I build machine learning pipelines using Python, from data preprocessing and feature engineering to model training, evaluation and explainability, with particular interests in computer vision, natural language processing and trustworthy AI. My academic research has strengthened my ability to design reproducible experiments, analyze evidence and communicate technical findings. I complement these skills with software engineering experience gained through developing secure, database-driven applications and REST-based systems. I'm seeking opportunities to turn research insights into reliable, practical AI solutions while continuing to grow as an engineer and researcher.
 
 - **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
 - Computational Theory focus · .NET minor · Three-time Dean's List
@@ -79,6 +79,6 @@ Extended the [original dataset](https://doi.org/10.17632/x7r7wdb39k.1) using pub
   <img alt="Animated contribution grid based on public GitHub activity" src="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
-*Updated automatically from public GitHub data. Language usage reflects repository bytes, not proficiency.*
+*Updated automatically using publicly visible GitHub data. Language usage reflects repository bytes, not proficiency.*
 
 <img src="assets/divider.svg" width="100%" alt="" />

@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" overflow="hidden" role="img" aria-label="Musfiqur Rahman — AI/ML Research and Software Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" overflow="hidden" role="img" aria-label="Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering">
   <title>Musfiqur Rahman</title>
-  <desc>AI/ML Research · Software Engineering. Computer Science and Engineering at AIUB.</desc>
+  <desc>AI/ML Engineering · Research · Software Engineering. Computer Science and Engineering at AIUB.</desc>
   <defs>
     <linearGradient id="night" x1="0" y1="0" x2="0.4" y2="1">
       <stop offset="0" stop-color="#05070f"/>
@@ -136,6 +136,6 @@
   </g>
 
   <rect x="270" y="196" width="360" height="1.4" rx="0.7" fill="url(#rule)"/>
-  <text x="450" y="228" text-anchor="middle" class="sans" font-size="23" font-weight="450" fill="#dbeafe">AI/ML Research · Software Engineering</text>
+  <text x="450" y="228" text-anchor="middle" class="sans" font-size="23" font-weight="450" fill="#dbeafe">AI/ML Engineering · Research · Software Engineering</text>
   <text x="450" y="255" text-anchor="middle" class="sans" font-size="17" fill="#a5f3ea">Computer Science &amp; Engineering · AIUB</text>
 </svg>
