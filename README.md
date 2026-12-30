@@ -48,6 +48,7 @@ Additional daily electricity records collected from the [Bangladesh Power Develo
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private research and productivity workspace; JavaScript, PostgreSQL, Supabase and access controls. [Public demo](https://lifeos-musfiq53062.vercel.app/)
 - **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Live](https://cms-musfiq53062.vercel.app/)
+- **[Car Rental Management System](https://github.com/Musfiq53062/Car-Rental-management)** — Independent Java 21/Swing portfolio edition with hashed local credentials, date-based availability, reservation history and cancellation. [Live browser simulation](https://musfiq53062.github.io/Car-Rental-management/)
 - **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET; inventory and billing coursework.
 - **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
