@@ -1,15 +1,12 @@
 <div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Research and Software Engineering" />
-<img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision, and software engineering" />
-
+<img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
 <img src="assets/badges.svg" width="100%" alt="AIUB CSE; CGPA 3.93/4.00; open to internships" />
 
-**[Portfolio](https://musfiq53062.github.io/Portfolio/) · [Public CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755)**
+**AI/ML Research · Software Engineering · Open to internships**
 
-**AI/ML Research · Software Engineering · AIUB CSE**
-
-Open to research internships and engineering opportunities.
+[Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
 </div>
 
@@ -17,80 +14,64 @@ Open to research internships and engineering opportunities.
 
 ## About me
 
-I'm Md. Musfiqur Rahman, a Computer Science and Engineering undergraduate at American International University–Bangladesh. My academic focus is Computational Theory, with a .NET minor. I work across applied machine learning and software development, from preparing and evaluating research datasets to building practical, data-driven applications. My research interests include computer vision, natural language processing, explainable AI and trustworthy machine learning. I enjoy connecting rigorous problem formulation with readable, maintainable implementations and evidence-based evaluation. I'm interested in research internships, AI/ML engineering, software engineering and collaborative projects where I can contribute and continue learning.
+I'm a CSE undergraduate at American International University–Bangladesh (AIUB), working on applied machine learning, explainable AI and practical software systems. I build research tools and data-driven applications, with an emphasis on reliable evaluation, reproducible experiments and maintainable code.
 
-## Education & recognition
+- **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
+- Computational Theory focus · .NET minor · Three-time Dean's List
+- IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
 
-- **B.Sc. in Computer Science and Engineering**, AIUB · 2023–2027 · Coursework completed
-- **CGPA 3.93/4.00** · Computational Theory focus · .NET minor
-- **Three-time Dean's List** · IRPC 2026 Grand Finale (Top 30 of 156 submissions) · BUET NSysS 2026 (PawSight poster accepted)
+<img src="assets/nightcity.svg" width="100%" alt="" />
 
-## Current focus
+## Research & publications
 
-<img src="assets/nightcity.svg" width="100%" alt="Illustrated night skyline, a decorative visual for current research focus" />
-
-Applied machine learning · Computer vision and NLP · Explainable AI · Dependable model evaluation · Research-oriented software · Relational databases.
-
-<img src="assets/waveform.svg" width="100%" alt="" />
-
-## Conference research
+**3 conference papers accepted and presented** · **1 published dataset**
 
 1. **Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh**  
-   IEEE i-COSTE 2026 · First author and presenter · Accepted and presented.  
-   Comparative ensemble classification and SHAP analysis across nine electricity regions. [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
+   IEEE i-COSTE 2026 · First author and presenter  
+   [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
 2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
-   ICCIT 2026 · Second author · Accepted and presented.
+   ICCIT 2026 · Second author
 3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Divisional Electricity Demand–Supply Indicators**  
-   ICCIT 2026 · Third author · Accepted and presented.
+   ICCIT 2026 · Third author
 
-*Conference acceptance and presentation are distinct from proceedings publication; publication links or DOIs are listed only when verified.*
-
-## Published dataset
+### Published dataset
 
 **Extended Bangladesh Electricity Dataset: Daily Demand, Generation, Load Shedding, and Supply Constraints (2019–2026)**  
-Mendeley Data, version 1 · 29 September 2026 · Co-authored with Md Ramim Islam.  
-**2,428 records × 45 variables** · 21 November 2019–3 August 2026 · CC BY 4.0. Extended earlier electricity data using public BPDB daily records, extracting and validating date-aligned variables.
+Mendeley Data · Co-authored with Md Ramim Islam · **2,428 records × 45 variables** · CC BY 4.0
 
-[Dataset and DOI](https://doi.org/10.17632/yp5y4thtfm.1) · [Original dataset](https://doi.org/10.17632/x7r7wdb39k.1)
+Extended the [original dataset](https://doi.org/10.17632/x7r7wdb39k.1) using public BPDB daily records through August 2026. [View published dataset](https://doi.org/10.17632/yp5y4thtfm.1)
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## Selected projects
 
-## Selected AI/ML projects
+**AI/ML research**
 
-- **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)** — Python, scikit-learn, LightGBM, XGBoost and SHAP for classification and model interpretation across nine electricity regions.
-- **[PawSight — Few-Shot Canine Eye Disease Classification](https://github.com/Musfiq53062/Pawsight)** — Team research prototype with PyTorch, pretrained ResNet-18 and prototype learning for few-shot image classification.
+- **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)** — Python ensemble models and SHAP explanations across nine electricity regions.
+- **[PawSight](https://github.com/Musfiq53062/Pawsight)** — Team research prototype for few-shot canine eye disease classification using PyTorch, ResNet-18 and prototype learning.
 
-## Selected engineering projects
+**Software engineering**
 
-- **[LifeOS — Private Workspace](https://github.com/Musfiq53062/LifeOs)** — JavaScript/Supabase/PostgreSQL workspace with structured research organization, access policies and encrypted backup. [Public overview](https://lifeos-musfiq53062.vercel.app/)
-- **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — JavaScript and Supabase CMS for reviewed content, controlled publishing, rule-based résumé matching and export. [Live site](https://cms-musfiq53062.vercel.app/)
-- **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET coursework for role-based medicine inventory and billing.
-- **[E-Store — Web Technology Group Project](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC coursework with catalog search, cart, orders, authentication and AJAX.
-- **[ASP.NET Core MVC — University Management](https://github.com/Musfiq53062/dotnet_lab)** — .NET coursework using MVC, Razor, EF Core, LINQ, validation and SQL Server connectivity.
+- **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private research and productivity workspace; JavaScript, PostgreSQL, Supabase and access controls. [Public demo](https://lifeos-musfiq53062.vercel.app/)
+- **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Live](https://cms-musfiq53062.vercel.app/)
+- **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — C# Windows Forms, SQL Server and ADO.NET; inventory and billing coursework.
+- **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
+- **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
-[Explore the full project portfolio](https://musfiq53062.github.io/Portfolio/#projects)
-
-## Languages
-
-<img src="assets/langs.svg" width="100%" alt="Programming language distribution by bytes in eligible public repositories; not a proficiency score" />
-
-*Generated from public repository language bytes. Notebook data is included and interpreted as repository content, not a skill rating.*
+[All projects and details](https://musfiq53062.github.io/Portfolio/#projects)
 
 ## Technical stack
 
-<img src="assets/marquee.svg" width="100%" alt="Technology stack: Python, C#, Java, JavaScript, PHP, PyTorch, scikit-learn, SHAP, React, .NET, PostgreSQL and related tools" />
+<img src="assets/marquee.svg" width="100%" alt="Python, C#, Java, JavaScript, PHP, PyTorch, scikit-learn, SHAP, React, .NET, PostgreSQL and related tools" />
 
-- **Programming:** Python, C#, Java, PHP, JavaScript, TypeScript, SQL; MATLAB coursework
-- **AI/ML and data:** PyTorch, scikit-learn, XGBoost, LightGBM, SHAP, pandas, NumPy, feature engineering, model evaluation
-- **Software:** React, HTML, CSS, Tailwind CSS, ASP.NET Core MVC, EF Core, PHP MVC, REST APIs, AJAX
-- **Databases:** PostgreSQL, Supabase, SQL Server, MySQL, ADO.NET
-- **Tools:** Git, GitHub Actions, Jupyter, Kaggle, Colab, LaTeX, Vite, Vercel, Playwright
+- **Languages:** Python, C#, Java, JavaScript, TypeScript, PHP, SQL
+- **Machine learning:** PyTorch, scikit-learn, XGBoost, LightGBM, SHAP, pandas, NumPy
+- **Web & backend:** React, Tailwind CSS, ASP.NET Core MVC, EF Core, REST APIs, PHP MVC
+- **Databases & tools:** PostgreSQL, Supabase, SQL Server, MySQL, Git, GitHub Actions, Jupyter, Kaggle
 
-## Contribution telemetry
+## GitHub activity
 
-<img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution activity, reporting period and streak metrics" />
+<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
 
-[View contribution activity on GitHub](https://github.com/Musfiq53062)
+<img src="assets/telemetry.svg" width="100%" alt="GitHub contribution activity, reporting period and streak metrics" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
@@ -98,12 +79,6 @@ Mendeley Data, version 1 · 29 September 2026 · Co-authored with Md Ramim Islam
   <img alt="Animated contribution grid based on public GitHub activity" src="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg" width="100%">
 </picture>
 
+*Updated automatically from public GitHub data. Language usage reflects repository bytes, not proficiency.*
+
 <img src="assets/divider.svg" width="100%" alt="" />
-
-<div align="center">
-
-**Let's connect**
-
-[GitHub](https://github.com/Musfiq53062) · [Repositories](https://github.com/Musfiq53062?tab=repositories) · [Portfolio](https://musfiq53062.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755)
-
-</div>
