@@ -22,6 +22,8 @@ I’m **Md. Musfiqur Rahman**, a Computer Science and Engineering undergraduate 
 - Computational Theory focus · .NET minor · Five-time Dean's List
 - IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
 
+- **Certificate of Participation** — Vision to Action: Responsible AI, Climate Tech, and Empowering the Next Generation · 20 December 2026 · AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB
+
 ## Featured AI/ML projects
 
 **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)**<br>
