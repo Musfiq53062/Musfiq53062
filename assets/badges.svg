@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="54" viewBox="0 0 900 54" role="img" aria-labelledby="title description">
-<title id="title">Academic and professional highlights</title><desc id="description">AIUB CSE, CGPA 3.93 of 4.00, open to research and engineering internships.</desc>
+<title id="title">Engineering profile highlights</title><desc id="description">AIUB CSE undergraduate, AI/ML research and engineering internships.</desc>
 <g font-family="Segoe UI,system-ui,sans-serif" font-size="18" font-weight="600">
 <rect x="47" y="5" width="215" height="44" rx="10" fill="#0f172a" stroke="#2dd4bf" stroke-opacity=".65"/>
 <text x="154.5" y="33" fill="#99f6e4" text-anchor="middle">AIUB · CSE</text>
 <rect x="273" y="5" width="225" height="44" rx="10" fill="#0f172a" stroke="#8b5cf6" stroke-opacity=".75"/>
-<text x="385.5" y="33" fill="#c4b5fd" text-anchor="middle">CGPA 3.93/4.00</text>
+<text x="385.5" y="33" fill="#c4b5fd" text-anchor="middle">AI/ML · Research</text>
 <rect x="509" y="5" width="344" height="44" rx="10" fill="#0f172a" stroke="#2dd4bf" stroke-opacity=".65"/>
 <circle cx="533" cy="27" r="5" fill="#5eead4"/>
 <text x="690" y="33" fill="#99f6e4" text-anchor="middle">OPEN TO INTERNSHIPS</text>
