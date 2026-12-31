@@ -10,6 +10,8 @@
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
+# Md. Musfiqur Rahman
+
 ## About
 
 I’m a CSE undergraduate at American International University–Bangladesh (AIUB), focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
@@ -27,38 +29,38 @@ I’m a CSE undergraduate at American International University–Bangladesh (AIU
 
 *GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
 
-## Stack
+## Technical stack
 
 <img src="assets/marquee.svg" width="100%" alt="Scrolling list of technical skills" />
 
-**Languages**
+### Languages
 
 Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
 
 <img src="assets/skills-languages.svg" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" />
 
-**AI / ML and data**
+### AI / ML and data
 
 PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
 
 <img src="assets/skills-ml.svg" alt="PyTorch and TensorFlow" />
 
-**Web, backend and databases**
+### Web, backend and databases
 
 Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
 
 <img src="assets/skills-web.svg" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" />
 
-**Engineering and deployment**
+### Engineering and deployment
 
 Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
 
 <img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Vercel and Linux" />
 
-## Projects
-
 <details>
 <summary><strong>Featured AI/ML projects</strong></summary>
+
+## Featured AI/ML projects
 
 **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)**<br>
 I compared classifiers in Python using **21,780 region-day samples** from nine electricity regions in Bangladesh. I used SHAP to examine how supply constraints affected LightGBM’s predictions of no, low or high load shedding.<br>
@@ -71,7 +73,18 @@ Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 e
 </details>
 
 <details>
+<summary><strong>Ongoing Research</strong></summary>
+
+- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
+- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
+- **Gene Expression Prediction** — Research in progress.
+
+</details>
+
+<details>
 <summary><strong>Selected software projects</strong></summary>
+
+## Selected software projects
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private workspace for research, academic records and daily planning, built with JavaScript, PostgreSQL and Supabase. [Read-only overview](https://lifeos-musfiq53062.vercel.app/)
 - **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Public portfolio](https://cms-musfiq53062.vercel.app/)
@@ -82,15 +95,6 @@ Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 e
 - **[3D Nature Scene](https://github.com/Musfiq53062/3D-Nature-Scene)** — Team project in C++17 and OpenGL with interactive terrain, six weather presets and a day–night cycle. [Explore the WebAssembly demo](https://musfiq53062.github.io/3D-Nature-Scene/)
 - **[OpenGL Rasterization Lab](https://github.com/Musfiq53062/OpenGL-Rasterization-Lab)** — C++17 coursework with all-octant DDA and midpoint rasterization, interactive FreeGLUT rendering and automated geometry tests. [Compare both algorithms](https://musfiq53062.github.io/OpenGL-Rasterization-Lab/)
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
-
-</details>
-
-<details>
-<summary><strong>Ongoing Research</strong></summary>
-
-- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
-- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
-- **Gene Expression Prediction** — Research in progress.
 
 </details>
 
