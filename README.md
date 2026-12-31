@@ -19,8 +19,10 @@
 I’m **Md. Musfiqur Rahman**, a Computer Science and Engineering undergraduate at American International University–Bangladesh (AIUB), Dhaka, Bangladesh. I work on explainable machine learning and computer vision, and I’m interested in natural language processing. Outside my research, I build web applications to organize academic work and manage my portfolio.
 
 - **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
-- Computational Theory focus · .NET minor · Five-time Dean's List
-- IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
+- Computational Theory focus · .NET minor · Five-time Dean's List · [Dean's List Honors, Fall 2024–25](https://musfiq53062.github.io/Portfolio/assets/certificates/aiub-deans-list-2025.jpg)
+- Academic documents: [HSC Certificate 2021](https://musfiq53062.github.io/Portfolio/assets/certificates/hsc-certificate-2021.jpg) · [SSC Certificate 2019](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-certificate-2019.jpg) · [SSC Academic Transcript 2019](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-transcript-2019.jpg)
+- IRPC 2026 Grand Finale (Top 30/156) · Certificate of Participation, 26 November 2026 · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/aiub-irpc-2026.jpg) · [Official AIUB event recap](https://www.aiub.edu/aiub-research-and-development-club-interdisciplinary-research-poster-competition-2026-)
+- BUET NSysS 2026 (PawSight poster accepted)
 
 - **Certificate of Participation** — Vision to Action: Responsible AI, Climate Tech, and Empowering the Next Generation · 20 December 2026 · AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/adsc-responsible-ai-2026.jpg)
 - **Certificate of Appreciation** — AIUB Sustainable Futures 2026 (“Be The Change”) · Poster Competition (Participation) · [Event: 24–25 August 2026](https://math.aiub.edu/aiub-sustainable-futures-2026-two-days-of-ideas-action-and-inspiration-under-the-theme-be-the-change) · American International University-Bangladesh (AIUB), AIUB-IQAC · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/aiub-sustainable-futures-2026.jpg)
@@ -53,12 +55,16 @@ Md Ramim Islam and I extended the 2019–2024 dataset by Hossain, Nafs and Yease
    [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
 2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
    IEEE ICCIT 2026 · Paper ID 1610 · Second author · Certificate of Presentation confirms paper presentation · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/iccit-2026-paper-1610.jpg)  
-   Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi
 3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators**  
    IEEE ICCIT 2026 · Paper ID 2253 · Third author · Certificate of Presentation confirms paper presentation · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/iccit-2026-paper-2253.jpg)  
-   Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul
 
 *Both ICCIT papers were presented at the [29th International Conference on Computer and Information Technology](https://iccit.org.bd/2026/about-iccit/), 18–20 December 2026, Long Beach Hotel, Cox's Bazar, organized by IEEE Bangladesh Section. Conference certificates confirm the papers' presentations; proceedings publication and DOI remain unverified.*
+
+## Ongoing Research
+
+- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
+- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
+- **Gene Expression Prediction** — Research in progress.
 
 ## Selected software projects
 
