@@ -51,9 +51,13 @@ Md Ramim Islam and I extended the 2019–2024 dataset by Hossain, Nafs and Yease
    IEEE i-COSTE 2026 · First author and presenter  
    [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
 2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
-   ICCIT 2026 · Second author
-3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Divisional Electricity Demand–Supply Indicators**  
-   ICCIT 2026 · Third author
+   IEEE ICCIT 2026 · Paper ID 1610 · Second author · Certificate of Presentation confirms paper presentation  
+   Authors (certificate order): Ahmed Asfaq, Rahman Md. Musfiqur, Afsar Khan Adib, Islam Md. Samiul, Hasan MD Mahadi
+3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators**  
+   IEEE ICCIT 2026 · Paper ID 2253 · Third author · Certificate of Presentation confirms paper presentation  
+   Authors (certificate order): Ahmed Asfaq, Afsar Khan Adib, Rahman Md. Musfiqur, Ahnaf Raiyan, Islam Md. Samiul
+
+*Both ICCIT papers were presented at the [29th International Conference on Computer and Information Technology](https://iccit.org.bd/2026/about-iccit/), 18–20 December 2026, Long Beach Hotel, Cox's Bazar, organized by IEEE Bangladesh Section. Conference certificates confirm the papers' presentations; proceedings publication and DOI remain unverified.*
 
 ## Selected software projects
 
