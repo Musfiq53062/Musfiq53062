@@ -20,7 +20,7 @@ I’m **Md. Musfiqur Rahman**, a Computer Science and Engineering undergraduate 
 
 - **B.Sc. CSE · 2023–2027** · Coursework completed · CGPA **3.93/4.00**
 - Computational Theory focus · .NET minor · Five-time Dean's List · [Dean's List Honors, Fall 2024–25](https://musfiq53062.github.io/Portfolio/assets/certificates/aiub-deans-list-2025.jpg)
-- Academic documents: [HSC Certificate 2021](https://musfiq53062.github.io/Portfolio/assets/certificates/hsc-certificate-2021.jpg) · [SSC Certificate 2019](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-certificate-2019.jpg) · [SSC Academic Transcript 2019](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-transcript-2019.jpg)
+- Academic documents: [HSC Certificate 2021 (redacted public copy)](https://musfiq53062.github.io/Portfolio/assets/certificates/hsc-certificate-2021.jpg?v=privacy-grey-20261231) · [SSC Certificate 2019 (redacted public copy)](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-certificate-2019.jpg?v=privacy-grey-20261231) · [SSC Academic Transcript 2019 (redacted public copy)](https://musfiq53062.github.io/Portfolio/assets/certificates/ssc-transcript-2019.jpg?v=privacy-grey-20261231)
 - IRPC 2026 Grand Finale (Top 30/156) · Certificate of Participation, 26 November 2026 · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/aiub-irpc-2026.jpg) · [Official AIUB event recap](https://www.aiub.edu/aiub-research-and-development-club-interdisciplinary-research-poster-competition-2026-)
 - BUET NSysS 2026 (PawSight poster accepted)
 
@@ -51,7 +51,7 @@ Md Ramim Islam and I extended the 2019–2024 dataset by Hossain, Nafs and Yease
 ### Conference papers (accepted and presented)
 
 1. **Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh**  
-   IEEE i-COSTE 2026 · First author and presenter  
+   IEEE i-COSTE 2026 · Paper ID 5090 · First author and presenter · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/icoste-2026-presentation.jpg)  
    [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
 2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
    IEEE ICCIT 2026 · Paper ID 1610 · Second author · Certificate of Presentation confirms paper presentation · [View certificate](https://musfiq53062.github.io/Portfolio/assets/certificates/iccit-2026-paper-1610.jpg)  
