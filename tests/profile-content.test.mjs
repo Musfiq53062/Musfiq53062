@@ -26,12 +26,31 @@ test('public profile keeps verified research accomplishments and excludes academ
  assert.match(badge,/AI\/ML · Research/);
 });
 
-test('selected work links to the six implemented flagship repositories',()=>{
- const work=profile.split('## Selected work')[1].split('## Research')[0];
- for(const project of ['Load-Shedding-Severity-Classification','Pawsight','CMS','LifeOs','Pharmacy_Management_System_CSharp','Car-Rental-management']){
-  assert.ok(work.includes('https://github.com/Musfiq53062/'+project+')'),project);
- }
- assert.equal((work.match(/^\| \[/gm)||[]).length,6);
+test('featured AI/ML and nine selected software projects have real repository and evidence links',()=>{
+ const ml=profile.split('## Featured AI/ML projects')[1].split('## Research')[0];
+ for(const path of ['Load-Shedding-Severity-Classification/blob/main/notebooks/load_shedding_severity.ipynb','Load-Shedding-Severity-Classification/blob/main/results/model_comparison.csv','Pawsight/blob/main/results/few_shot_results.csv','Pawsight#limitations'])assert.ok(ml.includes('https://github.com/Musfiq53062/'+path),path);
+ assert.match(ml,/no clinical validation/i);
+ const work=profile.split('## Selected software projects')[1].split('## Technical stack')[0];
+ for(const project of ['LifeOs','CMS','Car-Rental-management','Pharmacy_Management_System_CSharp','Data-Structures-and-Algorithms-Cpp','3D-Nature-Scene','OpenGL-Rasterization-Lab','dotnet_lab'])assert.ok(work.includes('https://github.com/Musfiq53062/'+project+')'),project);
+ assert.ok(work.includes('https://github.com/BorobhaiRion/Webtech-Group-4'));
+ for(const project of ['Car-Rental-management','3D-Nature-Scene','OpenGL-Rasterization-Lab'])assert.ok(work.includes('https://musfiq53062.github.io/'+project+'/'));
+ assert.equal((work.match(/^- \*\*\[/gm)||[]).length,9);
+ assert.ok(!profile.includes('## Selected work'));
+});
+
+test('individual confirmed conference papers retain verified titles, roles and no credential links',()=>{
+ const papers=profile.split('### Conference papers (accepted and presented)')[1].split('<details>')[0];
+ assert.equal((papers.match(/^\d+\. \*\*/gm)||[]).length,3);
+ for(const title of [
+  'Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh',
+  'Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models',
+  'Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators'
+ ]) assert.ok(papers.includes(title),title);
+ for(const role of ['First author and presenter','Second author','Third author'])assert.ok(papers.includes(role));
+ for(const id of ['5090','1610','2253'])assert.ok(papers.includes('Paper ID '+id));
+ assert.ok(papers.includes('https://vpc.aiub.edu/Files/student-research/'));
+ assert.ok(papers.includes('https://iccit.org.bd/2026/about-iccit/'));
+ assert.doesNotMatch(papers,/assets\/certificates|doi\.org\//);
 });
 
 test('profile navigation points to real sections and the public portfolio',()=>{
@@ -39,6 +58,7 @@ test('profile navigation points to real sections and the public portfolio',()=>{
  for(const m of profile.matchAll(/\]\(#([a-z0-9-]+)\)/g))assert.ok(headings.includes(m[1]),'Missing profile section: '+m[1]);
  assert.match(profile,/\[Portfolio\]\(https:\/\/musfiq53062\.github\.io\/Portfolio\/\)/);
  assert.match(profile,/C\+\+17 · Java/);
+ assert.match(profile,/\[CV\]\(https:\/\/musfiq53062\.github\.io\/Portfolio\/documents\/Md-Musfiqur-Rahman-CV\.pdf\)/);
 });
 
 test('restored authentic contribution and language visualizations are included once',()=>{

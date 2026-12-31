@@ -8,26 +8,47 @@
 
 # Md. Musfiqur Rahman
 
-I’m a CSE undergraduate at American International University–Bangladesh, focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
+## About me
+
+I’m a CSE undergraduate at American International University–Bangladesh (AIUB), focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
+
+- B.Sc. in Computer Science and Engineering · 2023–2027 (in progress) · Coursework completed
+- Academic focus: Computational Theory · Minor: .NET
 
 **Open to AI/ML, research and software engineering internships.**
 
-[Portfolio](https://musfiq53062.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [ORCID](https://orcid.org/0009-0003-5287-8755) · [Email](mailto:rahmanmdmusfiqur3@gmail.com)
+[Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
-## Selected work
+## Featured AI/ML projects
 
-| Project | What it does |
-| --- | --- |
-| [Regional Load-Shedding Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification) | Python classification pipelines and SHAP explanations across nine electricity regions. |
-| [PawSight](https://github.com/Musfiq53062/Pawsight) | Team few-shot canine eye image classification prototype using PyTorch, ResNet-18 and class prototypes. |
-| [Portfolio CMS](https://github.com/Musfiq53062/CMS) | Authenticated content management, rule-based résumé matching and document export. |
-| [LifeOS](https://github.com/Musfiq53062/LifeOs) | Private research and productivity workspace backed by Supabase and PostgreSQL. |
-| [Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp) | C# WinForms application for pharmacy inventory, billing and role-based workflows. |
-| [Car Rental Management](https://github.com/Musfiq53062/Car-Rental-management) | Java Swing portfolio edition with availability, reservation history and cancellation. |
+**[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)**<br>
+I compared classifiers in Python using **21,780 region-day samples** from nine electricity regions in Bangladesh. I used SHAP to examine how supply constraints affected LightGBM’s predictions of no, low or high load shedding.<br>
+[Analysis notebook](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification/blob/main/notebooks/load_shedding_severity.ipynb) · [Model comparison](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification/blob/main/results/model_comparison.csv)
 
-## Research
+**[PawSight · Few-shot classification of canine eye images](https://github.com/Musfiq53062/Pawsight)**<br>
+Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 examples per class. Accuracy averaged **91.69%** (SD 0.47 percentage points) across 20 episodes using the same 264 test images. The prototype has no clinical validation.<br>
+[Results by sample size](https://github.com/Musfiq53062/Pawsight/blob/main/results/few_shot_results.csv) · [Evaluation limits](https://github.com/Musfiq53062/Pawsight#limitations)
+
+## Research & publications
 
 Three conference papers accepted and presented (IEEE i-COSTE and ICCIT 2026) and one published dataset: [Extended Bangladesh Electricity Dataset, 2019–2026](https://doi.org/10.17632/yp5y4thtfm.1). [Research portfolio](https://musfiq53062.github.io/Portfolio/#research)
+
+### Conference papers (accepted and presented)
+
+1. **Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh**  
+   IEEE i-COSTE 2026 · Paper ID 5090 · First author and presenter · Accepted and presented.  
+   Compared regional severity classification models using supply-side and temporal features, with SHAP explanations of prediction drivers across nine electricity regions.  
+   [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
+2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
+   IEEE ICCIT 2026 · Paper ID 1610 · Second author · Accepted and presented.  
+   Benchmarked ensemble and deep-learning classifiers for five-class attack detection, with XGBoost reporting 99.09% macro-F1.  
+   [Conference](https://iccit.org.bd/2026/about-iccit/)
+3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators**  
+   IEEE ICCIT 2026 · Paper ID 2253 · Third author · Accepted and presented.  
+   Compared ten classifiers with feature engineering and SHAP; Random Forest reported 98.38% accuracy and 97.37% F1.  
+   [Conference](https://iccit.org.bd/2026/about-iccit/)
+
+*Conference acceptance and presentation are confirmed; proceedings publication and DOI are not claimed without independent verification.*
 
 <details>
 <summary><strong>Ongoing Research</strong></summary>
@@ -37,6 +58,18 @@ Three conference papers accepted and presented (IEEE i-COSTE and ICCIT 2026) and
 - **Gene Expression Prediction** — Research in progress.
 
 </details>
+
+## Selected software projects
+
+- **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private workspace for research, academic records and daily planning, built with JavaScript, PostgreSQL and Supabase. [Read-only overview](https://lifeos-musfiq53062.vercel.app/)
+- **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Public portfolio](https://cms-musfiq53062.vercel.app/)
+- **[Car Rental Management System](https://github.com/Musfiq53062/Car-Rental-management)** — Independent Java 21/Swing portfolio edition with hashed local credentials, date-based availability, reservation history and cancellation. [Live browser simulation](https://musfiq53062.github.io/Car-Rental-management/)
+- **[Pharmacy Management System](https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp)** — Inventory and billing coursework using C# Windows Forms, SQL Server and ADO.NET.
+- **[E-Store](https://github.com/BorobhaiRion/Webtech-Group-4)** — Team PHP/MySQL MVC e-commerce coursework with AJAX, authentication and orders.
+- **[Data Structures and Algorithms in C++](https://github.com/Musfiq53062/Data-Structures-and-Algorithms-Cpp)** — Refactored C++17 coursework covering 25 algorithm and data-structure topics, with 1,069 correctness checks, CI and sanitizer workflows.
+- **[3D Nature Scene](https://github.com/Musfiq53062/3D-Nature-Scene)** — Team project in C++17 and OpenGL with interactive terrain, six weather presets and a day–night cycle. [Explore the WebAssembly demo](https://musfiq53062.github.io/3D-Nature-Scene/)
+- **[OpenGL Rasterization Lab](https://github.com/Musfiq53062/OpenGL-Rasterization-Lab)** — C++17 coursework with all-octant DDA and midpoint rasterization, interactive FreeGLUT rendering and automated geometry tests. [Compare both algorithms](https://musfiq53062.github.io/OpenGL-Rasterization-Lab/)
+- **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
 ## Technical stack
 
