@@ -1,14 +1,16 @@
 <div align="center">
 
 <img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering" />
-<img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
-<img src="assets/badges.svg" width="100%" alt="AIUB CSE; AI/ML research; open to internships" />
+
+<img src="assets/intro.svg" width="70%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
+
+<img src="assets/badges.svg" width="66%" alt="AIUB CSE; AI/ML research; open to internships" />
 
 </div>
 
-# Md. Musfiqur Rahman
+<img src="assets/divider.svg" width="100%" alt="" />
 
-## About me
+## About
 
 I’m a CSE undergraduate at American International University–Bangladesh (AIUB), focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
 
@@ -19,7 +21,44 @@ I’m a CSE undergraduate at American International University–Bangladesh (AIU
 
 [Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
-## Featured AI/ML projects
+## Languages
+
+<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
+
+*GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
+
+## Stack
+
+<img src="assets/marquee.svg" width="100%" alt="Scrolling list of technical skills" />
+
+**Languages**
+
+Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
+
+<img src="assets/skills-languages.svg" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" />
+
+**AI / ML and data**
+
+PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
+
+<img src="assets/skills-ml.svg" alt="PyTorch and TensorFlow" />
+
+**Web, backend and databases**
+
+Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
+
+<img src="assets/skills-web.svg" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" />
+
+**Engineering and deployment**
+
+Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
+
+<img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Vercel and Linux" />
+
+## Projects
+
+<details>
+<summary><strong>Featured AI/ML projects</strong></summary>
 
 **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)**<br>
 I compared classifiers in Python using **21,780 region-day samples** from nine electricity regions in Bangladesh. I used SHAP to examine how supply constraints affected LightGBM’s predictions of no, low or high load shedding.<br>
@@ -29,16 +68,10 @@ I compared classifiers in Python using **21,780 region-day samples** from nine e
 Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 examples per class. Accuracy averaged **91.69%** (SD 0.47 percentage points) across 20 episodes using the same 264 test images. The prototype has no clinical validation.<br>
 [Results by sample size](https://github.com/Musfiq53062/Pawsight/blob/main/results/few_shot_results.csv) · [Evaluation limits](https://github.com/Musfiq53062/Pawsight#limitations)
 
-<details>
-<summary><strong>Ongoing Research</strong></summary>
-
-- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
-- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
-- **Gene Expression Prediction** — Research in progress.
-
 </details>
 
-## Selected software projects
+<details>
+<summary><strong>Selected software projects</strong></summary>
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private workspace for research, academic records and daily planning, built with JavaScript, PostgreSQL and Supabase. [Read-only overview](https://lifeos-musfiq53062.vercel.app/)
 - **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Public portfolio](https://cms-musfiq53062.vercel.app/)
@@ -50,47 +83,22 @@ Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 e
 - **[OpenGL Rasterization Lab](https://github.com/Musfiq53062/OpenGL-Rasterization-Lab)** — C++17 coursework with all-octant DDA and midpoint rasterization, interactive FreeGLUT rendering and automated geometry tests. [Compare both algorithms](https://musfiq53062.github.io/OpenGL-Rasterization-Lab/)
 - **[ASP.NET Core MVC](https://github.com/Musfiq53062/dotnet_lab)** — MVC coursework covering Razor, EF Core, LINQ and SQL Server.
 
-## Technical stack
+</details>
 
-Technologies used in my projects, research and coursework.
+<details>
+<summary><strong>Ongoing Research</strong></summary>
 
-### Languages
+- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
+- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
+- **Gene Expression Prediction** — Research in progress.
 
-Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
-
-<img src="assets/skills-languages.svg" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" />
-
-### AI / ML and data
-
-PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
-
-<img src="assets/skills-ml.svg" alt="PyTorch and TensorFlow" />
-
-### Web, backend and databases
-
-Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
-
-<img src="assets/skills-web.svg" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" />
-
-### Engineering and deployment
-
-Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
-
-<img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Vercel and Linux" />
+</details>
 
 ## Telemetry
 
 <img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution telemetry with reporting period, activity metrics and contribution heatmap" />
 
 *The chart shows public GitHub activity as of the last successful refresh. [Profile maintenance](https://github.com/Musfiq53062/Musfiq53062/actions/workflows/profile.yml) is configured for six-hour scheduled runs, manual runs and relevant pushes.*
-
-### Repository languages
-
-<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
-
-*GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
-
-### Contribution activity
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
@@ -99,3 +107,12 @@ Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
 </picture>
 
 *Contribution grid uses the same public calendar as the telemetry above.*
+
+<div align="center">
+
+<a href="https://github.com/Musfiq53062"><img src="https://img.shields.io/badge/GitHub-MUSFIQ53062-2dd4bf?style=for-the-badge&amp;logo=github&amp;labelColor=1e293b" alt="Musfiq53062 GitHub profile" /></a>
+<a href="https://github.com/Musfiq53062?tab=repositories"><img src="https://img.shields.io/badge/All-Repositories-8b5cf6?style=for-the-badge&amp;labelColor=1e293b" alt="All repositories" /></a>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+</div>
