@@ -4,16 +4,20 @@ import {readFileSync} from 'node:fs';
 import {skillRows} from '../.github/scripts/skill-icons.mjs';
 const profile=readFileSync('README.md','utf8');
 
-test('restored banners and skill rows use current local icons once',()=>{
- for(const file of ['assets/hero.svg','assets/intro.svg','assets/badges.svg']){
-  assert.equal(profile.split('src="'+file+'"').length-1,1,file);
- }
+test('single integrated neural hero and skill rows render current local icons once',()=>{
+ assert.equal(profile.split('src="assets/hero.svg"').length-1,1);
+ assert.doesNotMatch(profile,/src="assets\/(intro|badges)\.svg"/);
+ const hero=readFileSync('assets/hero.svg','utf8');
+ assert.match(hero,/Md. Musfiqur/);
+ assert.match(hero,/Rahman/);
+ assert.match(hero,/OPEN TO INTERNSHIPS/);
+ assert.match(hero,/prefers-reduced-motion/);
  for(const [file,svg] of skillRows()){
   assert.equal(profile.split('src="'+file+'"').length-1,1,file);
   assert.equal(readFileSync(file,'utf8'),svg,'Rebuild with node .github/scripts/skill-icons.mjs');
  }
  assert.ok(!profile.includes('src="assets/icons/'));
- for(const title of ['### Languages','### AI / ML and data','### Web, backend and databases','### Engineering and deployment'])assert.ok(profile.includes(title));
+ for(const title of ['<strong>Languages</strong>','<strong>AI / ML and data</strong>','<strong>Web, backend and databases</strong>','<strong>Engineering and deployment</strong>'])assert.ok(profile.includes(title));
 });
 
 test('public profile excludes detailed publications and academic credential details',()=>{
@@ -25,10 +29,10 @@ test('public profile excludes detailed publications and academic credential deta
 });
 
 test('featured AI/ML and nine selected software projects have real repository and evidence links',()=>{
- const ml=profile.split('## Featured AI/ML projects')[1].split('<details>')[0];
+ const ml=profile.split('<summary><strong>Featured AI/ML projects</strong></summary>')[1].split('</details>')[0];
  for(const path of ['Load-Shedding-Severity-Classification/blob/main/notebooks/load_shedding_severity.ipynb','Load-Shedding-Severity-Classification/blob/main/results/model_comparison.csv','Pawsight/blob/main/results/few_shot_results.csv','Pawsight#limitations'])assert.ok(ml.includes('https://github.com/Musfiq53062/'+path),path);
  assert.match(ml,/no clinical validation/i);
- const work=profile.split('## Selected software projects')[1].split('## Technical stack')[0];
+ const work=profile.split('<summary><strong>Selected software projects</strong></summary>')[1].split('</details>')[0];
  for(const project of ['LifeOs','CMS','Car-Rental-management','Pharmacy_Management_System_CSharp','Data-Structures-and-Algorithms-Cpp','3D-Nature-Scene','OpenGL-Rasterization-Lab','dotnet_lab'])assert.ok(work.includes('https://github.com/Musfiq53062/'+project+')'),project);
  assert.ok(work.includes('https://github.com/BorobhaiRion/Webtech-Group-4'));
  for(const project of ['Car-Rental-management','3D-Nature-Scene','OpenGL-Rasterization-Lab'])assert.ok(work.includes('https://musfiq53062.github.io/'+project+'/'));
@@ -61,7 +65,7 @@ test('restored authentic contribution and language visualizations are included o
 });
 
 test('name and undergraduate identity remain crawlable and ongoing research stays title/status-only',()=>{
- assert.match(profile,/^# Md\. Musfiqur Rahman$/m);
+ assert.match(profile,/\*\*Md\. Musfiqur Rahman\*\*/);
  assert.match(profile,/CSE undergraduate at American International University–Bangladesh/);
  const ongoing=profile.split('<summary><strong>Ongoing Research</strong></summary>')[1].split('</details>')[0];
  const lines=ongoing.split('\n').filter(x=>x.startsWith('- '));
@@ -71,4 +75,28 @@ test('name and undergraduate identity remain crawlable and ongoing research stay
   '- **Gene Expression Prediction** — Research in progress.'
  ]);
  assert.doesNotMatch(ongoing,/https?:\/\//);
+});
+
+test('six approved feature cards link to their correct repository or live demonstration',()=>{
+ const cards={
+ regional:'https://github.com/Musfiq53062/Load-Shedding-Severity-Classification',
+ pawsight:'https://github.com/Musfiq53062/Pawsight',
+ lifeos:'https://lifeos-musfiq53062.vercel.app/',
+ cms:'https://cms-musfiq53062.vercel.app/',
+ 'car-rental':'https://musfiq53062.github.io/Car-Rental-management/',
+ pharmacy:'https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp'
+ };
+ for(const [name,url] of Object.entries(cards)){
+  const asset='assets/projects/'+name+'.svg';
+  assert.equal(profile.split('src="'+asset+'"').length-1,1);
+  assert.ok(profile.includes('<a href="'+url+'"><img src="'+asset+'" width="49%" alt="'));
+  const svg=readFileSync(asset,'utf8');
+  assert.match(svg,/<title id="title">/);
+  assert.match(svg,/<desc id="desc">/);
+ }
+ assert.match(readFileSync('assets/projects/regional.svg','utf8'),/92\.2%/);
+ assert.match(readFileSync('assets/projects/pawsight.svg','utf8'),/91\.69%/);
+ assert.match(readFileSync('assets/projects/pawsight.svg','utf8'),/not clinically validated/);
+ assert.ok(profile.indexOf('## 01 · Featured Work')<profile.indexOf('## 02 · Technical Stack'));
+ assert.ok(profile.indexOf('## 02 · Technical Stack')<profile.indexOf('## 03 · GitHub Activity'));
 });

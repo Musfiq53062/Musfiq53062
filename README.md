@@ -1,66 +1,32 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering" />
-
-<img src="assets/intro.svg" width="70%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
-
-<img src="assets/badges.svg" width="66%" alt="AIUB CSE; AI/ML research; open to internships" />
+<img src="assets/hero.svg" width="100%" alt="Md. Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering" />
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt="" />
+## Building intelligent systems with clarity and purpose
 
-# Md. Musfiqur Rahman
-
-## About
-
-I’m a CSE undergraduate at American International University–Bangladesh (AIUB), focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
+I’m **Md. Musfiqur Rahman**, a CSE undergraduate at American International University–Bangladesh (AIUB), focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
 
 - B.Sc. in Computer Science and Engineering · 2023–2027 (in progress) · Coursework completed
 - Academic focus: Computational Theory · Minor: .NET
 
-**Open to AI/ML, research and software engineering internships.**
-
 [Portfolio](https://musfiq53062.github.io/Portfolio/) · [CV](https://musfiq53062.github.io/Portfolio/documents/Md-Musfiqur-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/md-musfiqur-rahman-060623248/) · [Email](mailto:rahmanmdmusfiqur3@gmail.com) · [ORCID](https://orcid.org/0009-0003-5287-8755)
 
-## Languages
+## 01 · Featured Work
 
-<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
+<div align="center">
 
-*GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
+<a href="https://github.com/Musfiq53062/Load-Shedding-Severity-Classification"><img src="assets/projects/regional.svg" width="49%" alt="Regional Load-Shedding Severity Classification — Python, SHAP, ML; voting ensemble 92.2% accuracy" /></a>&nbsp;<a href="https://github.com/Musfiq53062/Pawsight"><img src="assets/projects/pawsight.svg" width="49%" alt="PawSight — ResNet-18, 91.69% mean 50-shot accuracy; not clinically validated" /></a>
 
-## Technical stack
+<a href="https://lifeos-musfiq53062.vercel.app/"><img src="assets/projects/lifeos.svg" width="49%" alt="LifeOS — private research workspace; live overview" /></a>&nbsp;<a href="https://cms-musfiq53062.vercel.app/"><img src="assets/projects/cms.svg" width="49%" alt="Portfolio CMS and Résumé Builder — live portfolio" /></a>
 
-<img src="assets/marquee.svg" width="100%" alt="Scrolling list of technical skills" />
+<a href="https://musfiq53062.github.io/Car-Rental-management/"><img src="assets/projects/car-rental.svg" width="49%" alt="Car Rental Management — Java; live browser demo" /></a>&nbsp;<a href="https://github.com/Musfiq53062/Pharmacy_Management_System_CSharp"><img src="assets/projects/pharmacy.svg" width="49%" alt="Pharmacy Management — C#, SQL; repository" /></a>
 
-### Languages
-
-Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
-
-<img src="assets/skills-languages.svg" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" />
-
-### AI / ML and data
-
-PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
-
-<img src="assets/skills-ml.svg" alt="PyTorch and TensorFlow" />
-
-### Web, backend and databases
-
-Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
-
-<img src="assets/skills-web.svg" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" />
-
-### Engineering and deployment
-
-Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
-
-<img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Vercel and Linux" />
+</div>
 
 <details>
 <summary><strong>Featured AI/ML projects</strong></summary>
-
-## Featured AI/ML projects
 
 **[Regional Load-Shedding Severity Classification](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)**<br>
 I compared classifiers in Python using **21,780 region-day samples** from nine electricity regions in Bangladesh. I used SHAP to examine how supply constraints affected LightGBM’s predictions of no, low or high load shedding.<br>
@@ -73,18 +39,7 @@ Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 e
 </details>
 
 <details>
-<summary><strong>Ongoing Research</strong></summary>
-
-- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
-- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
-- **Gene Expression Prediction** — Research in progress.
-
-</details>
-
-<details>
 <summary><strong>Selected software projects</strong></summary>
-
-## Selected software projects
 
 - **[LifeOS](https://github.com/Musfiq53062/LifeOs)** — Private workspace for research, academic records and daily planning, built with JavaScript, PostgreSQL and Supabase. [Read-only overview](https://lifeos-musfiq53062.vercel.app/)
 - **[Portfolio CMS & Résumé Builder](https://github.com/Musfiq53062/CMS)** — Authenticated content management, rule-based résumé matching and document export. [Public portfolio](https://cms-musfiq53062.vercel.app/)
@@ -98,11 +53,35 @@ Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 e
 
 </details>
 
-## Telemetry
+<details>
+<summary><strong>Ongoing Research</strong></summary>
+
+- **Reducing Defect Escapes in Multi-View Industrial Inspection Through Visibility Prediction and Selective Processing** — Implementation and experimental validation in progress.
+- **Position-Sensitive Evidence Extraction for Long-Context Bangla Question Answering** — Manuscript under revision.
+- **Gene Expression Prediction** — Research in progress.
+
+</details>
+
+## 02 · Technical Stack
+
+<table>
+<tr><td width="22%"><strong>Languages</strong></td><td><img src="assets/skills-languages.svg" width="430" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" /><br/><sub>Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS</sub></td></tr>
+<tr><td width="22%"><strong>AI / ML and data</strong></td><td><img src="assets/skills-ml.svg" width="100" alt="PyTorch and TensorFlow" /><br/><sub>PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter</sub></td></tr>
+<tr><td width="22%"><strong>Web, backend and databases</strong></td><td><img src="assets/skills-web.svg" width="380" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" /><br/><sub>Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server</sub></td></tr>
+<tr><td width="22%"><strong>Engineering and deployment</strong></td><td><img src="assets/skills-tools.svg" width="270" alt="Git, GitHub, Docker, Vercel and Linux" /><br/><sub>Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle</sub></td></tr>
+</table>
+
+## 03 · GitHub Activity
 
 <img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution telemetry with reporting period, activity metrics and contribution heatmap" />
 
 *The chart shows public GitHub activity as of the last successful refresh. [Profile maintenance](https://github.com/Musfiq53062/Musfiq53062/actions/workflows/profile.yml) is configured for six-hour scheduled runs, manual runs and relevant pushes.*
+
+### Repository languages
+
+<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
+
+*GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
