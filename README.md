@@ -23,6 +23,7 @@ I’m **Md. Musfiqur Rahman**, a Computer Science and Engineering undergraduate 
 - IRPC 2026 Grand Finale (Top 30/156) · BUET NSysS 2026 (PawSight poster accepted)
 
 - **Certificate of Participation** — Vision to Action: Responsible AI, Climate Tech, and Empowering the Next Generation · 20 December 2026 · AIUB Data Science Club (ADSC), Office of Student Affairs, AIUB
+- **Certificate of Appreciation** — AIUB Sustainable Futures 2026 (“Be The Change”) · Poster Competition (Participation) · [Event: 24–25 August 2026](https://math.aiub.edu/aiub-sustainable-futures-2026-two-days-of-ideas-action-and-inspiration-under-the-theme-be-the-change) · American International University-Bangladesh (AIUB), AIUB-IQAC
 
 ## Featured AI/ML projects
 
