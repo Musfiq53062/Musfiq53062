@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="assets/hero.svg" width="100%" alt="Musfiqur Rahman — AI/ML Engineering, Research and Software Engineering" />
+<img src="assets/intro.svg" width="100%" alt="CSE undergraduate at AIUB; explainable AI, computer vision and software engineering" />
+<img src="assets/badges.svg" width="100%" alt="AIUB CSE; AI/ML research; open to internships" />
+
+</div>
+
 # Md. Musfiqur Rahman
 
 I’m a CSE undergraduate at American International University–Bangladesh, focused on AI/ML engineering, applied research and backend software development. I build interpretable models, reproducible data workflows and database-backed applications.
@@ -32,15 +40,50 @@ Three conference papers accepted and presented (IEEE i-COSTE and ICCIT 2026) and
 
 ## Technical stack
 
-**AI/ML and data:** Python, PyTorch, scikit-learn, XGBoost, LightGBM, pandas, NumPy, SHAP  
-**Software and backend:** C#, .NET, Java, JavaScript, TypeScript, REST APIs, SQL, PostgreSQL, Supabase  
-**Engineering:** Git, GitHub Actions, Docker (basics), Vercel, Linux
+Technologies used in my projects, research and coursework.
 
-<details>
-<summary><strong>GitHub activity</strong></summary>
+### Languages
 
-<img src="assets/telemetry.svg" width="680" alt="Public GitHub contribution activity, reporting period and contribution heatmap" />
+Python · C# · C++17 · Java · JavaScript · TypeScript · PHP · SQL · HTML · CSS
 
-Updated from public GitHub activity via [GitHub Actions](https://github.com/Musfiq53062/Musfiq53062/actions/workflows/profile.yml).
+<img src="assets/skills-languages.svg" alt="Python, C#, Java, JavaScript, TypeScript, PHP, HTML and CSS" />
 
-</details>
+### AI / ML and data
+
+PyTorch · TensorFlow/Keras (coursework) · scikit-learn · XGBoost · LightGBM · pandas · NumPy · SHAP · Jupyter
+
+<img src="assets/skills-ml.svg" alt="PyTorch and TensorFlow" />
+
+### Web, backend and databases
+
+Supabase · React · Vite · Tailwind CSS · .NET / ASP.NET Core · Entity Framework Core · REST APIs · PostgreSQL · MySQL · SQL Server
+
+<img src="assets/skills-web.svg" alt="Supabase, React, Vite, Tailwind CSS, .NET, PostgreSQL and MySQL" />
+
+### Engineering and deployment
+
+Git · GitHub · GitHub Actions · Docker (basic) · Vercel · Linux · Kaggle
+
+<img src="assets/skills-tools.svg" alt="Git, GitHub, Docker, Vercel and Linux" />
+
+## Telemetry
+
+<img src="assets/telemetry.svg" width="100%" alt="Public GitHub contribution telemetry with reporting period, activity metrics and contribution heatmap" />
+
+*The chart shows public GitHub activity as of the last successful refresh. [Profile maintenance](https://github.com/Musfiq53062/Musfiq53062/actions/workflows/profile.yml) is configured for six-hour scheduled runs, manual runs and relevant pushes.*
+
+### Repository languages
+
+<img src="assets/langs.svg" width="100%" alt="Language distribution by public repository bytes, not skill proficiency" />
+
+*GitHub Linguist measures code by file size, including notebooks. This chart excludes forks, archived or empty repositories and this profile.*
+
+### Contribution activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg">
+  <img alt="Animated contribution grid based on public GitHub activity" src="https://raw.githubusercontent.com/Musfiq53062/Musfiq53062/output/github-contribution-grid-snake.svg" width="100%">
+</picture>
+
+*Contribution grid uses the same public calendar as the telemetry above.*
