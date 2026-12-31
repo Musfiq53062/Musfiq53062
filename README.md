@@ -29,27 +29,6 @@ I compared classifiers in Python using **21,780 region-day samples** from nine e
 Our team fine-tuned ResNet-18 in PyTorch, then built class prototypes using 50 examples per class. Accuracy averaged **91.69%** (SD 0.47 percentage points) across 20 episodes using the same 264 test images. The prototype has no clinical validation.<br>
 [Results by sample size](https://github.com/Musfiq53062/Pawsight/blob/main/results/few_shot_results.csv) · [Evaluation limits](https://github.com/Musfiq53062/Pawsight#limitations)
 
-## Research & publications
-
-Three conference papers accepted and presented (IEEE i-COSTE and ICCIT 2026) and one published dataset: [Extended Bangladesh Electricity Dataset, 2019–2026](https://doi.org/10.17632/yp5y4thtfm.1). [Research portfolio](https://musfiq53062.github.io/Portfolio/#research)
-
-### Conference papers (accepted and presented)
-
-1. **Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh**  
-   IEEE i-COSTE 2026 · Paper ID 5090 · First author and presenter · Accepted and presented.  
-   Compared regional severity classification models using supply-side and temporal features, with SHAP explanations of prediction drivers across nine electricity regions.  
-   [AIUB research record](https://vpc.aiub.edu/Files/student-research/Explainable_Machine_Learning_for_Regional_Load-Shedding_Severity_Classification_Using_Supply-Side_Co.html) · [Code](https://github.com/Musfiq53062/Load-Shedding-Severity-Classification)
-2. **Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models**  
-   IEEE ICCIT 2026 · Paper ID 1610 · Second author · Accepted and presented.  
-   Benchmarked ensemble and deep-learning classifiers for five-class attack detection, with XGBoost reporting 99.09% macro-F1.  
-   [Conference](https://iccit.org.bd/2026/about-iccit/)
-3. **Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators**  
-   IEEE ICCIT 2026 · Paper ID 2253 · Third author · Accepted and presented.  
-   Compared ten classifiers with feature engineering and SHAP; Random Forest reported 98.38% accuracy and 97.37% F1.  
-   [Conference](https://iccit.org.bd/2026/about-iccit/)
-
-*Conference acceptance and presentation are confirmed; proceedings publication and DOI are not claimed without independent verification.*
-
 <details>
 <summary><strong>Ongoing Research</strong></summary>
 

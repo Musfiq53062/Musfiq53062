@@ -16,10 +16,8 @@ test('restored banners and skill rows use current local icons once',()=>{
  for(const title of ['### Languages','### AI / ML and data','### Web, backend and databases','### Engineering and deployment'])assert.ok(profile.includes(title));
 });
 
-test('public profile keeps verified research accomplishments and excludes academic credential details',()=>{
+test('public profile excludes detailed publications and academic credential details',()=>{
  assert.match(profile,/mailto:rahmanmdmusfiqur3@gmail\.com/);
- assert.match(profile,/Three conference papers accepted and presented \(IEEE i-COSTE and ICCIT 2026\) and one published dataset/);
- assert.match(profile,/10\.17632\/yp5y4thtfm\.1/);
  assert.doesNotMatch(profile,/CGPA|Dean.s List|assets\/certificates|SSC Certificate|HSC Certificate|Academic Transcript/);
  const badge=readFileSync('assets/badges.svg','utf8');
  assert.doesNotMatch(badge,/CGPA|3\.93/);
@@ -27,7 +25,7 @@ test('public profile keeps verified research accomplishments and excludes academ
 });
 
 test('featured AI/ML and nine selected software projects have real repository and evidence links',()=>{
- const ml=profile.split('## Featured AI/ML projects')[1].split('## Research')[0];
+ const ml=profile.split('## Featured AI/ML projects')[1].split('<details>')[0];
  for(const path of ['Load-Shedding-Severity-Classification/blob/main/notebooks/load_shedding_severity.ipynb','Load-Shedding-Severity-Classification/blob/main/results/model_comparison.csv','Pawsight/blob/main/results/few_shot_results.csv','Pawsight#limitations'])assert.ok(ml.includes('https://github.com/Musfiq53062/'+path),path);
  assert.match(ml,/no clinical validation/i);
  const work=profile.split('## Selected software projects')[1].split('## Technical stack')[0];
@@ -38,19 +36,10 @@ test('featured AI/ML and nine selected software projects have real repository an
  assert.ok(!profile.includes('## Selected work'));
 });
 
-test('individual confirmed conference papers retain verified titles, roles and no credential links',()=>{
- const papers=profile.split('### Conference papers (accepted and presented)')[1].split('<details>')[0];
- assert.equal((papers.match(/^\d+\. \*\*/gm)||[]).length,3);
- for(const title of [
-  'Explainable Machine Learning for Regional Load-Shedding Severity Classification Using Supply-Side Constraints in Bangladesh',
-  'Compact and Explainable Multi-Class Cyber-Attack Detection: A Comparative Evaluation of Ensemble and Deep Learning Models',
-  'Binary Detection of National Load-Shedding Events in Bangladesh Using Subnational Electricity Demand-Supply Indicators'
- ]) assert.ok(papers.includes(title),title);
- for(const role of ['First author and presenter','Second author','Third author'])assert.ok(papers.includes(role));
- for(const id of ['5090','1610','2253'])assert.ok(papers.includes('Paper ID '+id));
- assert.ok(papers.includes('https://vpc.aiub.edu/Files/student-research/'));
- assert.ok(papers.includes('https://iccit.org.bd/2026/about-iccit/'));
- assert.doesNotMatch(papers,/assets\/certificates|doi\.org\//);
+test('research and publications section is absent while ongoing research is independent',()=>{
+ assert.doesNotMatch(profile,/^## Research & publications$/mi);
+ assert.doesNotMatch(profile,/^### Conference papers|Paper ID (5090|1610|2253)|10\.17632\/yp5y4thtfm\.1/m);
+ assert.match(profile,/<details>\n<summary><strong>Ongoing Research<\/strong><\/summary>/);
 });
 
 test('profile navigation points to real sections and the public portfolio',()=>{
